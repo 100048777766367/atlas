@@ -1,6 +1,6 @@
 # 🗺️ BODHI-ATLAS: TỔNG TRẠM HOA TIÊU & ĐIỀU HÒA NỘI MÔ
-> **Đài Chỉ Huy Hải Đăng & Bản Đồ Số Sống Động** | **Kỷ nguyên hải đăng:** #96  
-> **Chứng Chỉ Lượng Tử Toàn Đàn CID:** `ee7de9d652e5bbd2ff5c649812a77cc2f388cae2b058fefa9666c69758a1204a902d779d4f13c49111247e7cfe5a9d50d405cb11b48c98162692805dc72bfbf3`
+> **Đài Chỉ Huy Hải Đăng & Bản Đồ Số Sống Động** | **Kỷ nguyên hải đăng:** #97  
+> **Chứng Chỉ Lượng Tử Toàn Đàn CID:** `6d7b5415223f5d7a137fd1e1564249da54320503a84627079b5edebf9848ff5825e3379eac09a9dc2c370448e8d2a54e3eafaeeeaaae9e01d3df6588309c981d`
 
 ---
 
