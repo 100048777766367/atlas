@@ -1,48 +1,46 @@
 {
     "contract": "bodhi.atlas.health.v3",
-    "epoch": 162,
-    "timestamp": 1798399360,
-    "health_score": 87.8,
+    "epoch": 163,
+    "timestamp": 1798400185,
+    "health_score": 88.3,
     "summary": {
         "total_nodes": 55,
-        "healthy_nodes": 27,
-        "stale_ttl_nodes": 22,
+        "healthy_nodes": 17,
+        "stale_ttl_nodes": 33,
         "running_nodes": 1,
-        "failing_nodes": [
-            "cortex"
-        ],
+        "failing_nodes": [],
         "ghost_nodes": [
             "Wpesetd-AI",
-            "cortex",
             "distill-01",
             "nexus-vault",
             "retina-evolved"
         ],
-        "lazarus_nodes": [],
+        "lazarus_nodes": [
+            "cortex"
+        ],
         "byzantine_outliers": [
             "Wpesetd-AI",
-            "cortex",
             "distill-01",
             "nexus-vault",
             "retina-evolved"
         ],
         "synapse_coverage_pct": 76.4,
-        "ttl_fresh_pct": 50.9,
+        "ttl_fresh_pct": 32.7,
         "rule_score": 83.3,
-        "ci_healthy_ratio": 98.2
+        "ci_healthy_ratio": 100.0
     },
     "pipeline_integrity": {
         "contract": "🟠 STALE (Quá TTL 4h)",
         "tag": "🟡 RUNNING",
         "storage": "🟠 STALE (Quá TTL 4h)",
         "nexus-08": "🟢 ONLINE",
-        "vault": "🟢 ONLINE",
-        "refinery": "🟢 ONLINE",
-        "forge": "🟠 STALE (Quá TTL 4h)",
+        "vault": "🟠 STALE (Quá TTL 4h)",
+        "refinery": "🟠 STALE (Quá TTL 4h)",
+        "forge": "🟢 ONLINE",
         "distill": "🟢 ONLINE",
-        "golem": "🟢 ONLINE",
+        "golem": "🟠 STALE (Quá TTL 4h)",
         "oracle": "🟢 ONLINE",
-        "cortex": "🔴 DEGRADED (Lỗi CI)",
+        "cortex": "🟢 ONLINE",
         "atlas": "🟢 ONLINE"
     },
     "audit_12_cases": [
@@ -51,14 +49,14 @@
             "case": "Nút Ma chập chờn (>72h)",
             "level": "WARN",
             "status": "🟡 CẢNH BÁO",
-            "desc": "5/55 nút ngủ đông (>72h): Wpesetd-AI, cortex, distill-01, nexus-vault"
+            "desc": "4/55 nút ngủ đông (>72h): Wpesetd-AI, distill-01, nexus-vault, retina-evolved"
         },
         {
             "id": 2,
             "case": "Nút Hồi sinh (Lazarus)",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Sẵn sàng cấp chứng chỉ hồi sinh (0 nút vừa phục hồi)"
+            "desc": "Đã cấp chứng chỉ hồi sinh cho 1 nút: cortex"
         },
         {
             "id": 3,
@@ -72,14 +70,14 @@
             "case": "Đói quặng / Delta-CID",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "9 nút có CID hợp lệ (0 nút biến thiên Delta-CID)"
+            "desc": "9 nút có CID hợp lệ (2 nút biến thiên Delta-CID)"
         },
         {
             "id": 5,
             "case": "Chân lý đối kháng (MAD/CI)",
             "level": "WARN",
             "status": "🟡 CẢNH BÁO",
-            "desc": "1 nút lỗi CI (cortex); 5 ngoại lai MAD"
+            "desc": "4 nút ngoại lai thời gian (MAD > 3σ)"
         },
         {
             "id": 6,
@@ -93,7 +91,7 @@
             "case": "Khai khống FLOPS / Lò đúc",
             "level": "WARN",
             "status": "🟡 CẢNH BÁO",
-            "desc": "Chuỗi tính toán ngủ đông/quá TTL: forge"
+            "desc": "Chuỗi tính toán ngủ đông/quá TTL: golem"
         },
         {
             "id": 8,
@@ -107,7 +105,7 @@
             "case": "Quá nhiệt / Hạn mức API",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Chu kỳ quét 6.6s | Hạn mức API còn 4943"
+            "desc": "Chu kỳ quét 7.3s | Hạn mức API còn 4886"
         },
         {
             "id": 10,
@@ -121,7 +119,7 @@
             "case": "Chỉ thị hết hạn (TTL = 4h)",
             "level": "WARN",
             "status": "🟡 CẢNH BÁO",
-            "desc": "28/55 nút (51%) trong TTL 4h; 27 nút quá hạn"
+            "desc": "18/55 nút (33%) trong TTL 4h; 37 nút quá hạn"
         },
         {
             "id": 12,
@@ -132,7 +130,7 @@
         }
     ],
     "rate_limit": {
-        "remaining": 4943,
+        "remaining": 4886,
         "limit": 5000,
         "source": "github_api"
     }
