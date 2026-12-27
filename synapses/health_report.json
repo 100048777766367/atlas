@@ -1,0 +1,139 @@
+{
+    "contract": "bodhi.atlas.health.v3",
+    "epoch": 162,
+    "timestamp": 1798399360,
+    "health_score": 87.8,
+    "summary": {
+        "total_nodes": 55,
+        "healthy_nodes": 27,
+        "stale_ttl_nodes": 22,
+        "running_nodes": 1,
+        "failing_nodes": [
+            "cortex"
+        ],
+        "ghost_nodes": [
+            "Wpesetd-AI",
+            "cortex",
+            "distill-01",
+            "nexus-vault",
+            "retina-evolved"
+        ],
+        "lazarus_nodes": [],
+        "byzantine_outliers": [
+            "Wpesetd-AI",
+            "cortex",
+            "distill-01",
+            "nexus-vault",
+            "retina-evolved"
+        ],
+        "synapse_coverage_pct": 76.4,
+        "ttl_fresh_pct": 50.9,
+        "rule_score": 83.3,
+        "ci_healthy_ratio": 98.2
+    },
+    "pipeline_integrity": {
+        "contract": "🟠 STALE (Quá TTL 4h)",
+        "tag": "🟡 RUNNING",
+        "storage": "🟠 STALE (Quá TTL 4h)",
+        "nexus-08": "🟢 ONLINE",
+        "vault": "🟢 ONLINE",
+        "refinery": "🟢 ONLINE",
+        "forge": "🟠 STALE (Quá TTL 4h)",
+        "distill": "🟢 ONLINE",
+        "golem": "🟢 ONLINE",
+        "oracle": "🟢 ONLINE",
+        "cortex": "🔴 DEGRADED (Lỗi CI)",
+        "atlas": "🟢 ONLINE"
+    },
+    "audit_12_cases": [
+        {
+            "id": 1,
+            "case": "Nút Ma chập chờn (>72h)",
+            "level": "WARN",
+            "status": "🟡 CẢNH BÁO",
+            "desc": "5/55 nút ngủ đông (>72h): Wpesetd-AI, cortex, distill-01, nexus-vault"
+        },
+        {
+            "id": 2,
+            "case": "Nút Hồi sinh (Lazarus)",
+            "level": "PASS",
+            "status": "🟢 AN TOÀN",
+            "desc": "Sẵn sàng cấp chứng chỉ hồi sinh (0 nút vừa phục hồi)"
+        },
+        {
+            "id": 3,
+            "case": "Bản sao ẩn danh (Shadow)",
+            "level": "PASS",
+            "status": "🟢 KIỂM SOÁT",
+            "desc": "Phát hiện 0 shadow clones bên ngoài tài khoản"
+        },
+        {
+            "id": 4,
+            "case": "Đói quặng / Delta-CID",
+            "level": "PASS",
+            "status": "🟢 AN TOÀN",
+            "desc": "9 nút có CID hợp lệ (0 nút biến thiên Delta-CID)"
+        },
+        {
+            "id": 5,
+            "case": "Chân lý đối kháng (MAD/CI)",
+            "level": "WARN",
+            "status": "🟡 CẢNH BÁO",
+            "desc": "1 nút lỗi CI (cortex); 5 ngoại lai MAD"
+        },
+        {
+            "id": 6,
+            "case": "Rò rỉ PII / Bí mật",
+            "level": "PASS",
+            "status": "🟢 AN TOÀN",
+            "desc": "Quét ISO Class 1 Zero-PII: 0 rò rỉ token/email cá nhân"
+        },
+        {
+            "id": 7,
+            "case": "Khai khống FLOPS / Lò đúc",
+            "level": "WARN",
+            "status": "🟡 CẢNH BÁO",
+            "desc": "Chuỗi tính toán ngủ đông/quá TTL: forge"
+        },
+        {
+            "id": 8,
+            "case": "Lưu giữ tri thức (>=85%)",
+            "level": "PASS",
+            "status": "🟢 AN TOÀN",
+            "desc": "Độ lưu giữ hạm đội đạt 100.0% (>= 85%)"
+        },
+        {
+            "id": 9,
+            "case": "Quá nhiệt / Hạn mức API",
+            "level": "PASS",
+            "status": "🟢 AN TOÀN",
+            "desc": "Chu kỳ quét 6.6s | Hạn mức API còn 4943"
+        },
+        {
+            "id": 10,
+            "case": "Hành động điếc (Synapse ACK)",
+            "level": "PASS",
+            "status": "🟢 AN TOÀN",
+            "desc": "42/55 nút (76%) phát sóng synapse_forward.json hợp lệ"
+        },
+        {
+            "id": 11,
+            "case": "Chỉ thị hết hạn (TTL = 4h)",
+            "level": "WARN",
+            "status": "🟡 CẢNH BÁO",
+            "desc": "28/55 nút (51%) trong TTL 4h; 27 nút quá hạn"
+        },
+        {
+            "id": 12,
+            "case": "Cách ly Kho & Tiền giấy",
+            "level": "PASS",
+            "status": "🟢 AN TOÀN",
+            "desc": "8 nút tài chính/kho lưu trữ tách biệt an toàn (0 CI fail)"
+        }
+    ],
+    "rate_limit": {
+        "remaining": 4943,
+        "limit": 5000,
+        "source": "github_api"
+    }
+}
