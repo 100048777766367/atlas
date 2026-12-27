@@ -1,7 +1,7 @@
 {
     "contract": "bodhi.atlas.health.v3.1",
-    "epoch": 165,
-    "timestamp": 1798409739,
+    "epoch": 166,
+    "timestamp": 1798410335,
     "health_score": 94.2,
     "high_water_mark": {
         "best_health_score": 94.2,
@@ -9,12 +9,20 @@
         "best_total_nodes": 85,
         "best_epoch": 165,
         "delta_from_peak": 0.0,
-        "trend": "📈 NEW_PEAK (Phá đỉnh tiến hóa)"
+        "trend": "➡️ AT_PEAK (Giữ vững đỉnh)"
     },
     "history": [
         {
             "epoch": 165,
             "timestamp": 1798409739,
+            "health_score": 94.2,
+            "high_water_mark": 94.2,
+            "ci_healthy_ratio": 100.0,
+            "total_nodes": 85
+        },
+        {
+            "epoch": 166,
+            "timestamp": 1798410335,
             "health_score": 94.2,
             "high_water_mark": 94.2,
             "ci_healthy_ratio": 100.0,
@@ -25,9 +33,9 @@
         "total_nodes": 85,
         "scheduled_nodes": 57,
         "on_demand_nodes": 28,
-        "healthy_nodes": 47,
+        "healthy_nodes": 48,
         "standby_ready_nodes": 28,
-        "stale_ttl_nodes": 6,
+        "stale_ttl_nodes": 5,
         "running_nodes": 1,
         "failing_nodes": [],
         "ghost_nodes": [
@@ -35,16 +43,14 @@
             "nexus-vault",
             "retina-evolved"
         ],
-        "lazarus_nodes": [
-            "Wpesetd-AI"
-        ],
+        "lazarus_nodes": [],
         "byzantine_outliers": [
             "distill-01",
             "nexus-vault",
             "retina-evolved"
         ],
         "synapse_coverage_pct": 78.9,
-        "ttl_fresh_pct": 84.2,
+        "ttl_fresh_pct": 86.0,
         "rule_score": 91.7,
         "ci_healthy_ratio": 100.0,
         "sub_ecosystems": {
@@ -82,8 +88,8 @@
             },
             "P5_SENSORY_SWARM_CORE": {
                 "total": 18,
-                "healthy": 14,
-                "stale": 3,
+                "healthy": 15,
+                "stale": 2,
                 "running": 0,
                 "failing": 0,
                 "ghost": 1
@@ -120,7 +126,7 @@
             "case": "Nút Hồi sinh (Lazarus)",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Đã cấp chứng chỉ hồi sinh cho 1 nút: Wpesetd-AI"
+            "desc": "Sẵn sàng cấp chứng chỉ hồi sinh (0 nút vừa phục hồi)"
         },
         {
             "id": 3,
@@ -134,7 +140,7 @@
             "case": "Đói quặng / Delta-CID",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "11 nút có CID hợp lệ (9 nút biến thiên Delta-CID)"
+            "desc": "13 nút có CID hợp lệ (2 nút biến thiên Delta-CID)"
         },
         {
             "id": 5,
@@ -169,7 +175,7 @@
             "case": "Quá nhiệt / Hạn mức API",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Chu kỳ quét 4.6s | Hạn mức API còn 4913"
+            "desc": "Chu kỳ quét 4.0s | Hạn mức API còn 4826"
         },
         {
             "id": 10,
@@ -183,7 +189,7 @@
             "case": "Chỉ thị hết hạn (TTL 6.5h)",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "48/57 nút cron (84%) còn hạn TTL <= 6.5h"
+            "desc": "49/57 nút cron (86%) còn hạn TTL <= 6.5h"
         },
         {
             "id": 12,
@@ -194,7 +200,7 @@
         }
     ],
     "rate_limit": {
-        "remaining": 4913,
+        "remaining": 4826,
         "limit": 5000,
         "source": "github_api"
     }

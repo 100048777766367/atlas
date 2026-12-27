@@ -1,6 +1,6 @@
 {
-    "epoch": 165,
-    "timestamp": 1798409739,
+    "epoch": 166,
+    "timestamp": 1798410335,
     "health_score": 94.2,
     "high_water_mark": {
         "best_health_score": 94.2,
@@ -8,7 +8,7 @@
         "best_total_nodes": 85,
         "best_epoch": 165,
         "delta_from_peak": 0.0,
-        "trend": "📈 NEW_PEAK (Phá đỉnh tiến hóa)"
+        "trend": "➡️ AT_PEAK (Giữ vững đỉnh)"
     },
     "pipeline_integrity": {
         "contract": "🟢 ONLINE",
@@ -34,18 +34,18 @@
             "mode": "scheduled",
             "branch": "main",
             "updated": "2026-11-12T07:21:49Z",
-            "pushed_at": "2026-12-27T22:15:21Z",
+            "pushed_at": "2026-12-27T22:15:40Z",
             "forks": 0,
             "topics": [],
             "private": false,
             "has_synapse": true,
-            "synapse_contract": "bodhi.atlas.v3",
-            "synapse_cid": "2e77004301ff27b79c5f85eec846af07ef7822cfae169853c409120832858000e1e1b5567b26c0c77073821286e5085a4441635e3b4eb0f430f6d4445e57363f",
-            "synapse_epoch": 164,
+            "synapse_contract": "bodhi.atlas.v3.1",
+            "synapse_cid": "f73eac7019faf8454d279274a7cfb8bb98f8b5d694e50b01d070d65fe8257d58b0c2c0ea751149b82d92404c642ccf553839dff6faf2aaf5bd7c3c65d0db2779",
+            "synapse_epoch": 165,
             "ci_state": "success",
             "ci_workflow": "Atlas Supreme Homeostasis Lifecycle",
-            "ci_run_url": "https://github.com/100048777766367/atlas/actions/runs/52179721738",
-            "ci_updated_at": "2026-12-27T22:15:32Z",
+            "ci_run_url": "https://github.com/100048777766367/atlas/actions/runs/52180902028",
+            "ci_updated_at": "2026-12-27T22:25:28Z",
             "consecutive_failures": 0,
             "age_hours": 0.0,
             "ttl_ok": true,
@@ -71,7 +71,7 @@
             "ci_run_url": "https://github.com/100048777766367/atlas-01/actions/runs/52170302936",
             "ci_updated_at": "2026-12-27T20:56:43Z",
             "consecutive_failures": 0,
-            "age_hours": 1.31,
+            "age_hours": 1.48,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -95,7 +95,7 @@
             "ci_run_url": "https://github.com/100048777766367/contract/actions/runs/52167042095",
             "ci_updated_at": "2026-12-27T20:29:21Z",
             "consecutive_failures": 0,
-            "age_hours": 1.77,
+            "age_hours": 1.94,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -119,7 +119,7 @@
             "ci_run_url": "https://github.com/100048777766367/genome/actions/runs/52166604538",
             "ci_updated_at": "2026-12-27T20:25:42Z",
             "consecutive_failures": 0,
-            "age_hours": 1.83,
+            "age_hours": 2.0,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -143,7 +143,7 @@
             "ci_run_url": "https://github.com/100048777766367/homeostasis/actions/runs/52169906551",
             "ci_updated_at": "2026-12-27T20:53:19Z",
             "consecutive_failures": 0,
-            "age_hours": 1.37,
+            "age_hours": 1.54,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -167,7 +167,7 @@
             "ci_run_url": "https://github.com/100048777766367/metal/actions/runs/52170593930",
             "ci_updated_at": "2026-12-27T20:59:31Z",
             "consecutive_failures": 0,
-            "age_hours": 1.27,
+            "age_hours": 1.43,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -191,7 +191,7 @@
             "ci_run_url": "https://github.com/100048777766367/sieu-xor-node/actions/runs/52169677000",
             "ci_updated_at": "2026-12-27T20:51:24Z",
             "consecutive_failures": 0,
-            "age_hours": 1.4,
+            "age_hours": 1.57,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -215,7 +215,7 @@
             "ci_run_url": "https://github.com/100048777766367/capsule/actions/runs/51716451190",
             "ci_updated_at": "2026-12-25T03:23:26Z",
             "consecutive_failures": 0,
-            "age_hours": 66.87,
+            "age_hours": 67.03,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -239,7 +239,7 @@
             "ci_run_url": "https://github.com/100048777766367/choice/actions/runs/51722635999",
             "ci_updated_at": "2026-12-25T04:13:16Z",
             "consecutive_failures": 0,
-            "age_hours": 66.04,
+            "age_hours": 66.2,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -263,7 +263,7 @@
             "ci_run_url": "https://github.com/100048777766367/clean/actions/runs/51775983557",
             "ci_updated_at": "2026-12-25T11:13:15Z",
             "consecutive_failures": 0,
-            "age_hours": 59.04,
+            "age_hours": 59.2,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -274,20 +274,20 @@
             "mode": "on_demand",
             "branch": "main",
             "updated": "2026-10-24T08:43:27Z",
-            "pushed_at": "2026-10-24T08:43:23Z",
+            "pushed_at": "2026-12-27T22:24:50Z",
             "forks": 0,
             "topics": [],
             "private": false,
-            "has_synapse": false,
-            "synapse_contract": null,
-            "synapse_cid": null,
+            "has_synapse": true,
+            "synapse_contract": "bodhi.console.v2",
+            "synapse_cid": "a37b28f24a8d80872afeda05b65973bf8f9fd374d934778cafab5cf86d53ab61a88ca46e4ebf5766342d5108bfdbd841cb27e70b88042bb9013a949cd83f1f89",
             "synapse_epoch": null,
             "ci_state": "success",
-            "ci_workflow": "github_actions in /. - Update #1825355743",
-            "ci_run_url": "https://github.com/100048777766367/console/actions/runs/51950283586",
-            "ci_updated_at": "2026-12-26T12:51:54Z",
+            "ci_workflow": "Console Lifecycle",
+            "ci_run_url": "https://github.com/100048777766367/console/actions/runs/52180819589",
+            "ci_updated_at": "2026-12-27T22:24:54Z",
             "consecutive_failures": 0,
-            "age_hours": 33.39,
+            "age_hours": 0.01,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -311,7 +311,7 @@
             "ci_run_url": "https://github.com/100048777766367/cover/actions/runs/51708823286",
             "ci_updated_at": "2026-12-25T02:23:29Z",
             "consecutive_failures": 0,
-            "age_hours": 67.87,
+            "age_hours": 68.03,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -322,7 +322,7 @@
             "mode": "on_demand",
             "branch": "main",
             "updated": "2026-10-23T14:12:20Z",
-            "pushed_at": "2026-10-23T14:12:16Z",
+            "pushed_at": "2026-12-27T22:16:22Z",
             "forks": 0,
             "topics": [],
             "private": false,
@@ -330,12 +330,12 @@
             "synapse_contract": null,
             "synapse_cid": null,
             "synapse_epoch": null,
-            "ci_state": "none",
-            "ci_workflow": null,
-            "ci_run_url": null,
-            "ci_updated_at": null,
+            "ci_state": "success",
+            "ci_workflow": "Ecosystem Explorer",
+            "ci_run_url": "https://github.com/100048777766367/ecosystem-explorer/actions/runs/52179813185",
+            "ci_updated_at": "2026-12-27T22:16:24Z",
             "consecutive_failures": 0,
-            "age_hours": 1568.05,
+            "age_hours": 0.15,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -359,7 +359,7 @@
             "ci_run_url": "https://github.com/100048777766367/investigation/actions/runs/51828587774",
             "ci_updated_at": "2026-12-25T18:23:31Z",
             "consecutive_failures": 0,
-            "age_hours": 51.87,
+            "age_hours": 52.03,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -383,7 +383,7 @@
             "ci_run_url": "https://github.com/100048777766367/manifest/actions/runs/51717729443",
             "ci_updated_at": "2026-12-25T03:33:34Z",
             "consecutive_failures": 0,
-            "age_hours": 66.7,
+            "age_hours": 66.87,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -407,7 +407,7 @@
             "ci_run_url": "https://github.com/100048777766367/medicine/actions/runs/51707523898",
             "ci_updated_at": "2026-12-25T02:13:29Z",
             "consecutive_failures": 0,
-            "age_hours": 68.04,
+            "age_hours": 68.2,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -431,7 +431,7 @@
             "ci_run_url": "https://github.com/100048777766367/monitor/actions/runs/51761024060",
             "ci_updated_at": "2026-12-25T09:13:20Z",
             "consecutive_failures": 0,
-            "age_hours": 61.04,
+            "age_hours": 61.2,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -455,7 +455,7 @@
             "ci_run_url": "https://github.com/100048777766367/on/actions/runs/51845268824",
             "ci_updated_at": "2026-12-25T20:43:22Z",
             "consecutive_failures": 0,
-            "age_hours": 49.54,
+            "age_hours": 49.7,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -479,7 +479,7 @@
             "ci_run_url": "https://github.com/100048777766367/open/actions/runs/51703727541",
             "ci_updated_at": "2026-12-25T01:43:39Z",
             "consecutive_failures": 0,
-            "age_hours": 68.53,
+            "age_hours": 68.7,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -503,7 +503,7 @@
             "ci_run_url": "https://github.com/100048777766367/open-code/actions/runs/51871237626",
             "ci_updated_at": "2026-12-26T00:32:05Z",
             "consecutive_failures": 0,
-            "age_hours": 45.73,
+            "age_hours": 45.89,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -527,7 +527,7 @@
             "ci_run_url": "https://github.com/100048777766367/open-dir/actions/runs/51961577487",
             "ci_updated_at": "2026-12-26T14:32:02Z",
             "consecutive_failures": 0,
-            "age_hours": 31.73,
+            "age_hours": 31.89,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -551,7 +551,7 @@
             "ci_run_url": "https://github.com/100048777766367/open-file/actions/runs/51946959370",
             "ci_updated_at": "2026-12-26T12:22:03Z",
             "consecutive_failures": 0,
-            "age_hours": 33.89,
+            "age_hours": 34.06,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -575,7 +575,7 @@
             "ci_run_url": "https://github.com/100048777766367/open-tree/actions/runs/51889710949",
             "ci_updated_at": "2026-12-26T03:22:00Z",
             "consecutive_failures": 0,
-            "age_hours": 42.89,
+            "age_hours": 43.06,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -599,7 +599,7 @@
             "ci_run_url": "https://github.com/100048777766367/pilot/actions/runs/51810164405",
             "ci_updated_at": "2026-12-25T15:53:15Z",
             "consecutive_failures": 0,
-            "age_hours": 54.37,
+            "age_hours": 54.54,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -623,7 +623,7 @@
             "ci_run_url": "https://github.com/100048777766367/quarantine/actions/runs/51811447382",
             "ci_updated_at": "2026-12-25T16:03:46Z",
             "consecutive_failures": 0,
-            "age_hours": 54.2,
+            "age_hours": 54.36,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -647,7 +647,7 @@
             "ci_run_url": "https://github.com/100048777766367/release/actions/runs/51777231519",
             "ci_updated_at": "2026-12-25T11:23:27Z",
             "consecutive_failures": 0,
-            "age_hours": 58.87,
+            "age_hours": 59.03,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -671,7 +671,7 @@
             "ci_run_url": "https://github.com/100048777766367/review/actions/runs/51715149920",
             "ci_updated_at": "2026-12-25T03:13:22Z",
             "consecutive_failures": 0,
-            "age_hours": 67.04,
+            "age_hours": 67.2,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -695,7 +695,7 @@
             "ci_run_url": "https://github.com/100048777766367/rollback/actions/runs/51810163723",
             "ci_updated_at": "2026-12-25T15:53:19Z",
             "consecutive_failures": 0,
-            "age_hours": 54.37,
+            "age_hours": 54.54,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -719,7 +719,7 @@
             "ci_run_url": "https://github.com/100048777766367/seal/actions/runs/51742864888",
             "ci_updated_at": "2026-12-25T06:53:20Z",
             "consecutive_failures": 0,
-            "age_hours": 63.37,
+            "age_hours": 63.54,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -743,7 +743,7 @@
             "ci_run_url": "https://github.com/100048777766367/signal/actions/runs/51711370011",
             "ci_updated_at": "2026-12-25T02:43:32Z",
             "consecutive_failures": 0,
-            "age_hours": 67.53,
+            "age_hours": 67.7,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -767,7 +767,7 @@
             "ci_run_url": "https://github.com/100048777766367/storage/actions/runs/51801481538",
             "ci_updated_at": "2026-12-25T14:43:13Z",
             "consecutive_failures": 0,
-            "age_hours": 55.54,
+            "age_hours": 55.71,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -791,7 +791,7 @@
             "ci_run_url": "https://github.com/100048777766367/switch/actions/runs/51757194810",
             "ci_updated_at": "2026-12-25T08:43:28Z",
             "consecutive_failures": 0,
-            "age_hours": 61.54,
+            "age_hours": 61.7,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -802,7 +802,7 @@
             "mode": "scheduled",
             "branch": "main",
             "updated": "2026-10-24T06:34:50Z",
-            "pushed_at": "2026-12-27T19:33:09Z",
+            "pushed_at": "2026-12-27T22:17:01Z",
             "forks": 0,
             "topics": [],
             "private": false,
@@ -815,7 +815,7 @@
             "ci_run_url": "https://github.com/100048777766367/tag/actions/runs/52160604045",
             "ci_updated_at": "2026-12-27T19:35:08Z",
             "consecutive_failures": 0,
-            "age_hours": 2.67,
+            "age_hours": 0.14,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟡 RUNNING"
@@ -839,7 +839,7 @@
             "ci_run_url": "https://github.com/100048777766367/testing/actions/runs/51785700872",
             "ci_updated_at": "2026-12-25T12:33:52Z",
             "consecutive_failures": 0,
-            "age_hours": 57.7,
+            "age_hours": 57.86,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -863,7 +863,7 @@
             "ci_run_url": "https://github.com/100048777766367/verify/actions/runs/51837046682",
             "ci_updated_at": "2026-12-25T19:33:24Z",
             "consecutive_failures": 0,
-            "age_hours": 50.7,
+            "age_hours": 50.87,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -887,7 +887,7 @@
             "ci_run_url": "https://github.com/100048777766367/cortex/actions/runs/52160319200",
             "ci_updated_at": "2026-12-27T19:33:04Z",
             "consecutive_failures": 0,
-            "age_hours": 2.71,
+            "age_hours": 2.87,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -911,7 +911,7 @@
             "ci_run_url": "https://github.com/100048777766367/distill/actions/runs/52169742685",
             "ci_updated_at": "2026-12-27T20:51:55Z",
             "consecutive_failures": 0,
-            "age_hours": 1.39,
+            "age_hours": 1.56,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -935,7 +935,7 @@
             "ci_run_url": null,
             "ci_updated_at": null,
             "consecutive_failures": 0,
-            "age_hours": 1693.26,
+            "age_hours": 1693.43,
             "ttl_ok": false,
             "is_ghost": true,
             "health": "⚪ GHOST"
@@ -959,7 +959,7 @@
             "ci_run_url": "https://github.com/100048777766367/forge/actions/runs/52167895475",
             "ci_updated_at": "2026-12-27T20:36:20Z",
             "consecutive_failures": 0,
-            "age_hours": 1.65,
+            "age_hours": 1.82,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -983,7 +983,7 @@
             "ci_run_url": "https://github.com/100048777766367/golem/actions/runs/52168607346",
             "ci_updated_at": "2026-12-27T20:42:23Z",
             "consecutive_failures": 0,
-            "age_hours": 1.55,
+            "age_hours": 1.72,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1007,7 +1007,7 @@
             "ci_run_url": "https://github.com/100048777766367/oracle/actions/runs/52171527876",
             "ci_updated_at": "2026-12-27T21:06:49Z",
             "consecutive_failures": 0,
-            "age_hours": 1.15,
+            "age_hours": 1.31,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1031,7 +1031,7 @@
             "ci_run_url": "https://github.com/100048777766367/refinery/actions/runs/52169244139",
             "ci_updated_at": "2026-12-27T20:47:44Z",
             "consecutive_failures": 0,
-            "age_hours": 1.46,
+            "age_hours": 1.63,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1042,20 +1042,20 @@
             "mode": "scheduled",
             "branch": "main",
             "updated": "2026-11-12T08:02:26Z",
-            "pushed_at": "2026-12-27T20:35:54Z",
+            "pushed_at": "2026-12-27T22:17:01Z",
             "forks": 0,
             "topics": [],
             "private": false,
             "has_synapse": true,
             "synapse_contract": "bodhi.refinery.q1",
-            "synapse_cid": "ebb2477454184999ea819ce9a3e9cf35737b41b8ff32e08f41b9763b508240bb15530dea869b235ee5f3ba38a2ba5aafd669e8060ef35757cf2262736064d3dc",
-            "synapse_epoch": 194,
+            "synapse_cid": "5e7d9182b3303423fdf601db061cf0cb79d683fc04d231d0fadb1ffc3aec7eda879fdb6375d292e90e3c8b150353e9c8f5158311ebc8f663f993aef894b57f92",
+            "synapse_epoch": 195,
             "ci_state": "success",
-            "ci_workflow": "Vault-03 Apex Recombinant Lifecycle",
-            "ci_run_url": "https://github.com/100048777766367/refinery-01/actions/runs/52167846560",
-            "ci_updated_at": "2026-12-27T20:35:58Z",
+            "ci_workflow": "Refinery-01 Independent Cleanroom Lifecycle",
+            "ci_run_url": "https://github.com/100048777766367/refinery-01/actions/runs/52179895707",
+            "ci_updated_at": "2026-12-27T22:17:04Z",
             "consecutive_failures": 0,
-            "age_hours": 1.66,
+            "age_hours": 0.14,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1079,7 +1079,7 @@
             "ci_run_url": "https://github.com/100048777766367/vault/actions/runs/52168514410",
             "ci_updated_at": "2026-12-27T20:41:38Z",
             "consecutive_failures": 0,
-            "age_hours": 1.57,
+            "age_hours": 1.73,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1103,7 +1103,7 @@
             "ci_run_url": "https://github.com/100048777766367/vault-01/actions/runs/52168337660",
             "ci_updated_at": "2026-12-27T20:40:12Z",
             "consecutive_failures": 0,
-            "age_hours": 1.59,
+            "age_hours": 1.76,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1114,7 +1114,7 @@
             "mode": "scheduled",
             "branch": "main",
             "updated": "2026-11-12T08:10:13Z",
-            "pushed_at": "2026-12-27T20:39:39Z",
+            "pushed_at": "2026-12-27T22:16:11Z",
             "forks": 0,
             "topics": [],
             "private": false,
@@ -1127,7 +1127,7 @@
             "ci_run_url": "https://github.com/100048777766367/vault-02/actions/runs/52168276821",
             "ci_updated_at": "2026-12-27T20:39:42Z",
             "consecutive_failures": 0,
-            "age_hours": 1.6,
+            "age_hours": 0.16,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1138,7 +1138,7 @@
             "mode": "scheduled",
             "branch": "main",
             "updated": "2026-11-12T08:10:31Z",
-            "pushed_at": "2026-12-27T20:39:58Z",
+            "pushed_at": "2026-12-27T22:16:18Z",
             "forks": 0,
             "topics": [],
             "private": false,
@@ -1151,7 +1151,7 @@
             "ci_run_url": "https://github.com/100048777766367/vault-03/actions/runs/52168317288",
             "ci_updated_at": "2026-12-27T20:40:01Z",
             "consecutive_failures": 0,
-            "age_hours": 1.59,
+            "age_hours": 0.15,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1175,7 +1175,7 @@
             "ci_run_url": "https://github.com/100048777766367/vault-04/actions/runs/52169332944",
             "ci_updated_at": "2026-12-27T20:48:30Z",
             "consecutive_failures": 0,
-            "age_hours": 1.45,
+            "age_hours": 1.62,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1199,7 +1199,7 @@
             "ci_run_url": "https://github.com/100048777766367/nexus/actions/runs/52170662693",
             "ci_updated_at": "2026-12-27T21:00:03Z",
             "consecutive_failures": 0,
-            "age_hours": 1.26,
+            "age_hours": 1.42,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1223,7 +1223,7 @@
             "ci_run_url": "https://github.com/100048777766367/nexus-01/actions/runs/52167828939",
             "ci_updated_at": "2026-12-27T20:36:01Z",
             "consecutive_failures": 0,
-            "age_hours": 1.66,
+            "age_hours": 1.83,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1247,7 +1247,7 @@
             "ci_run_url": "https://github.com/100048777766367/nexus-02/actions/runs/52169018503",
             "ci_updated_at": "2026-12-27T20:45:57Z",
             "consecutive_failures": 0,
-            "age_hours": 1.49,
+            "age_hours": 1.66,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1271,7 +1271,7 @@
             "ci_run_url": "https://github.com/100048777766367/nexus-03/actions/runs/52169521993",
             "ci_updated_at": "2026-12-27T20:50:12Z",
             "consecutive_failures": 0,
-            "age_hours": 1.42,
+            "age_hours": 1.59,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1295,7 +1295,7 @@
             "ci_run_url": "https://github.com/100048777766367/nexus-04/actions/runs/52169308238",
             "ci_updated_at": "2026-12-27T20:48:36Z",
             "consecutive_failures": 0,
-            "age_hours": 1.45,
+            "age_hours": 1.62,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1319,7 +1319,7 @@
             "ci_run_url": "https://github.com/100048777766367/nexus-05/actions/runs/52170364126",
             "ci_updated_at": "2026-12-27T20:57:18Z",
             "consecutive_failures": 0,
-            "age_hours": 1.3,
+            "age_hours": 1.47,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1343,7 +1343,7 @@
             "ci_run_url": "https://github.com/100048777766367/nexus-06/actions/runs/52168435046",
             "ci_updated_at": "2026-12-27T20:41:03Z",
             "consecutive_failures": 0,
-            "age_hours": 1.58,
+            "age_hours": 1.74,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1367,7 +1367,7 @@
             "ci_run_url": "https://github.com/100048777766367/nexus-07/actions/runs/52170473955",
             "ci_updated_at": "2026-12-27T20:58:17Z",
             "consecutive_failures": 0,
-            "age_hours": 1.29,
+            "age_hours": 1.45,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1391,7 +1391,7 @@
             "ci_run_url": "https://github.com/100048777766367/nexus-08/actions/runs/52171283300",
             "ci_updated_at": "2026-12-27T21:05:10Z",
             "consecutive_failures": 0,
-            "age_hours": 1.17,
+            "age_hours": 1.34,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1415,7 +1415,7 @@
             "ci_run_url": "https://github.com/100048777766367/nexus-09/actions/runs/52171039377",
             "ci_updated_at": "2026-12-27T21:02:55Z",
             "consecutive_failures": 0,
-            "age_hours": 1.21,
+            "age_hours": 1.38,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1439,7 +1439,7 @@
             "ci_run_url": "https://github.com/100048777766367/nexus-10/actions/runs/52172240753",
             "ci_updated_at": "2026-12-27T21:12:57Z",
             "consecutive_failures": 0,
-            "age_hours": 1.04,
+            "age_hours": 1.21,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1463,7 +1463,7 @@
             "ci_run_url": "https://github.com/100048777766367/nexus-11/actions/runs/52166937252",
             "ci_updated_at": "2026-12-27T20:28:27Z",
             "consecutive_failures": 0,
-            "age_hours": 1.79,
+            "age_hours": 1.95,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1487,7 +1487,7 @@
             "ci_run_url": "https://github.com/100048777766367/nexus-12/actions/runs/52167274458",
             "ci_updated_at": "2026-12-27T20:31:16Z",
             "consecutive_failures": 0,
-            "age_hours": 1.74,
+            "age_hours": 1.9,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1511,7 +1511,7 @@
             "ci_run_url": "https://github.com/100048777766367/nexus-13/actions/runs/52168167698",
             "ci_updated_at": "2026-12-27T20:38:47Z",
             "consecutive_failures": 0,
-            "age_hours": 1.61,
+            "age_hours": 1.78,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1535,7 +1535,7 @@
             "ci_run_url": "https://github.com/100048777766367/nexus-14/actions/runs/52168544971",
             "ci_updated_at": "2026-12-27T20:41:55Z",
             "consecutive_failures": 0,
-            "age_hours": 1.56,
+            "age_hours": 1.73,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1559,7 +1559,7 @@
             "ci_run_url": "https://github.com/100048777766367/nexus-forge/actions/runs/52117879928",
             "ci_updated_at": "2026-12-27T13:47:50Z",
             "consecutive_failures": 0,
-            "age_hours": 8.46,
+            "age_hours": 8.63,
             "ttl_ok": false,
             "is_ghost": false,
             "health": "🟠 STALE_TTL"
@@ -1583,7 +1583,7 @@
             "ci_run_url": "https://github.com/100048777766367/nexus-lottery/actions/runs/52049520542",
             "ci_updated_at": "2026-12-27T03:17:21Z",
             "consecutive_failures": 0,
-            "age_hours": 18.97,
+            "age_hours": 19.14,
             "ttl_ok": false,
             "is_ghost": false,
             "health": "🟠 STALE_TTL"
@@ -1607,7 +1607,7 @@
             "ci_run_url": "https://github.com/100048777766367/nexus-treasury/actions/runs/52116645976",
             "ci_updated_at": "2026-12-27T13:37:02Z",
             "consecutive_failures": 0,
-            "age_hours": 8.64,
+            "age_hours": 8.81,
             "ttl_ok": false,
             "is_ghost": false,
             "health": "🟠 STALE_TTL"
@@ -1631,7 +1631,7 @@
             "ci_run_url": null,
             "ci_updated_at": null,
             "consecutive_failures": 0,
-            "age_hours": 1718.56,
+            "age_hours": 1718.72,
             "ttl_ok": false,
             "is_ghost": true,
             "health": "⚪ GHOST"
@@ -1665,7 +1665,7 @@
             "ci_run_url": "https://github.com/100048777766367/Wpesetd-AI/actions/runs/25815664789",
             "ci_updated_at": "2026-12-04T04:20:59Z",
             "consecutive_failures": 0,
-            "age_hours": 569.91,
+            "age_hours": 570.08,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 STANDBY_READY"
@@ -1689,7 +1689,7 @@
             "ci_run_url": "https://github.com/100048777766367/cochlea/actions/runs/52119094042",
             "ci_updated_at": "2026-12-27T13:58:06Z",
             "consecutive_failures": 0,
-            "age_hours": 8.29,
+            "age_hours": 8.46,
             "ttl_ok": false,
             "is_ghost": false,
             "health": "🟠 STALE_TTL"
@@ -1713,7 +1713,7 @@
             "ci_run_url": "https://github.com/100048777766367/monad/actions/runs/52177343589",
             "ci_updated_at": "2026-12-27T21:56:01Z",
             "consecutive_failures": 0,
-            "age_hours": 0.33,
+            "age_hours": 0.49,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1737,7 +1737,7 @@
             "ci_run_url": "https://github.com/100048777766367/monad-01/actions/runs/52146451722",
             "ci_updated_at": "2026-12-27T17:39:29Z",
             "consecutive_failures": 0,
-            "age_hours": 4.6,
+            "age_hours": 4.77,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1761,7 +1761,7 @@
             "ci_run_url": "https://github.com/100048777766367/monad-02/actions/runs/52169818081",
             "ci_updated_at": "2026-12-27T20:52:59Z",
             "consecutive_failures": 0,
-            "age_hours": 1.38,
+            "age_hours": 1.54,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1785,7 +1785,7 @@
             "ci_run_url": "https://github.com/100048777766367/motor/actions/runs/52179101579",
             "ci_updated_at": "2026-12-27T22:10:38Z",
             "consecutive_failures": 0,
-            "age_hours": 0.08,
+            "age_hours": 0.25,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1809,7 +1809,7 @@
             "ci_run_url": "https://github.com/100048777766367/neuron/actions/runs/52177174940",
             "ci_updated_at": "2026-12-27T21:54:26Z",
             "consecutive_failures": 0,
-            "age_hours": 0.35,
+            "age_hours": 0.52,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1820,23 +1820,23 @@
             "mode": "scheduled",
             "branch": "main",
             "updated": "2026-11-12T08:19:43Z",
-            "pushed_at": "2026-12-27T13:29:13Z",
+            "pushed_at": "2026-12-27T22:23:29Z",
             "forks": 0,
             "topics": [],
             "private": false,
             "has_synapse": true,
-            "synapse_contract": "bodhi.olfactory.v1",
-            "synapse_cid": null,
-            "synapse_epoch": null,
+            "synapse_contract": "bodhi.olfactory.v2",
+            "synapse_cid": "d2951359df27d83b9f2d34297894d33110a66e7e7bf78e50151c27ee97c97b81f37318656021d63a97a9f3cc7d27d1ee530b6b23abff8f6e5ec34c76c8b5c6e0",
+            "synapse_epoch": 2,
             "ci_state": "success",
-            "ci_workflow": "Vòng Đời Khứu Giác Tự Trị (Olfactory HA)",
-            "ci_run_url": "https://github.com/100048777766367/olfactory/actions/runs/52115670805",
-            "ci_updated_at": "2026-12-27T13:29:15Z",
+            "ci_workflow": "Vòng Đời Khứu Giác Tự Trị (Olfactory HA v2.0)",
+            "ci_run_url": "https://github.com/100048777766367/olfactory/actions/runs/52180666323",
+            "ci_updated_at": "2026-12-27T22:23:32Z",
             "consecutive_failures": 0,
-            "age_hours": 8.77,
-            "ttl_ok": false,
+            "age_hours": 0.03,
+            "ttl_ok": true,
             "is_ghost": false,
-            "health": "🟠 STALE_TTL"
+            "health": "🟢 HEALTHY"
         },
         {
             "name": "retina",
@@ -1857,7 +1857,7 @@
             "ci_run_url": "https://github.com/100048777766367/retina/actions/runs/52117690251",
             "ci_updated_at": "2026-12-27T13:46:11Z",
             "consecutive_failures": 0,
-            "age_hours": 8.49,
+            "age_hours": 8.66,
             "ttl_ok": false,
             "is_ghost": false,
             "health": "🟠 STALE_TTL"
@@ -1881,7 +1881,7 @@
             "ci_run_url": "https://github.com/100048777766367/retina-evolved/actions/runs/51323313832",
             "ci_updated_at": "2026-12-23T11:41:01Z",
             "consecutive_failures": 0,
-            "age_hours": 106.58,
+            "age_hours": 106.74,
             "ttl_ok": false,
             "is_ghost": true,
             "health": "⚪ GHOST"
@@ -1905,7 +1905,7 @@
             "ci_run_url": "https://github.com/100048777766367/seed/actions/runs/52165931652",
             "ci_updated_at": "2026-12-27T20:20:11Z",
             "consecutive_failures": 0,
-            "age_hours": 1.92,
+            "age_hours": 2.09,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1929,7 +1929,7 @@
             "ci_run_url": "https://github.com/100048777766367/seed-01/actions/runs/52168324546",
             "ci_updated_at": "2026-12-27T20:40:13Z",
             "consecutive_failures": 0,
-            "age_hours": 1.59,
+            "age_hours": 1.76,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1953,7 +1953,7 @@
             "ci_run_url": "https://github.com/100048777766367/seed-02/actions/runs/52170590454",
             "ci_updated_at": "2026-12-27T20:59:23Z",
             "consecutive_failures": 0,
-            "age_hours": 1.27,
+            "age_hours": 1.44,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -1977,7 +1977,7 @@
             "ci_run_url": "https://github.com/100048777766367/seed-bodhi/actions/runs/52169966045",
             "ci_updated_at": "2026-12-27T20:53:56Z",
             "consecutive_failures": 0,
-            "age_hours": 1.36,
+            "age_hours": 1.53,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -2001,7 +2001,7 @@
             "ci_run_url": "https://github.com/100048777766367/seed-bodhi-02/actions/runs/52168082631",
             "ci_updated_at": "2026-12-27T20:38:18Z",
             "consecutive_failures": 0,
-            "age_hours": 1.62,
+            "age_hours": 1.79,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -2025,7 +2025,7 @@
             "ci_run_url": "https://github.com/100048777766367/shunya/actions/runs/52158895897",
             "ci_updated_at": "2026-12-27T19:21:14Z",
             "consecutive_failures": 0,
-            "age_hours": 2.91,
+            "age_hours": 3.07,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -2049,7 +2049,7 @@
             "ci_run_url": "https://github.com/100048777766367/tactile/actions/runs/52178998522",
             "ci_updated_at": "2026-12-27T22:09:50Z",
             "consecutive_failures": 0,
-            "age_hours": 0.1,
+            "age_hours": 0.26,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
@@ -2073,7 +2073,7 @@
             "ci_run_url": "https://github.com/100048777766367/thalamus/actions/runs/52167179927",
             "ci_updated_at": "2026-12-27T20:30:37Z",
             "consecutive_failures": 0,
-            "age_hours": 1.75,
+            "age_hours": 1.92,
             "ttl_ok": true,
             "is_ghost": false,
             "health": "🟢 HEALTHY"
