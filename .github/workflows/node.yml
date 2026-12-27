@@ -5,8 +5,8 @@ on:
     branches: [ main, master ]
   workflow_dispatch:
   schedule:
-    # Tự động tuần tra và đo kiểm cân bằng nội môi thực mỗi 4 tiếng
-    - cron: '0 */4 * * *'
+    # Đồng hồ sinh học Pha 6 (`:55`) — quét sau khi các trạm :00/:15/:25/:35/:45 hoàn tất
+    - cron: '55 */4 * * *'
 
 permissions:
   contents: write
@@ -29,7 +29,7 @@ jobs:
         with:
           python-version: '3.14'
 
-      - name: Vận hành Đài Chỉ Huy Atlas v3.0 (Real Homeostasis)
+      - name: Vận hành Đài Chỉ Huy Atlas v3.1 (85 Nút & Monotonic Ratchet)
         env:
           REPO_OWNER: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -52,7 +52,7 @@ jobs:
           git add -A
 
           if ! git diff --staged --quiet; then
-            git commit -m "🗺️ [Atlas Homeostasis v3.0] Kiểm toán 12 ngoại lệ thực & Cập nhật bản đồ mặt tiền #(1+N) [skip ci]"
+            git commit -m "🗺️ [Atlas Homeostasis v3.1] 5 Phân hệ (85 nút) & Monotonic Ratchet #(1+N) [skip ci]"
             git push origin "HEAD:$TARGET_BRANCH"
           else
             echo "Toàn đàn tĩnh lặng, không có biến thiên mới."
