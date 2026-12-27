@@ -1,4 +1,4 @@
-"""SmartFleetRadar v3.0 — Paginated Fleet Discovery & Live Telemetry Probes.
+"""SmartFleetRadar v3.1 — Full 85-Node Bodhi Discovery, 5 Sub-Ecosystems & Live Telemetry.
 
 Zero external dependencies (Python 3.14 stdlib only).
 """
@@ -28,12 +28,16 @@ def _parse_iso_ts(iso_str: str | None) -> float | None:
 
 
 class SmartFleetRadar:
-    """Discovers Bodhi ecosystem repositories and probes live CI + synapse telemetry."""
+    """Discovers all 5 Bodhi sub-ecosystems (85+ repos) and probes live CI + synapse telemetry."""
 
-    # Expanded whitelist covering all Bodhi lineages + metadata/ontology infrastructure
+    # Prefix/token-based Bodhi lineage clans
     ECOSYSTEM_CLANS: tuple[str, ...] = (
         "contract",
         "atlas",
+        "homeostasis",
+        "genome",
+        "metal",
+        "sieu-xor",
         "nexus",
         "cortex",
         "neuron",
@@ -48,32 +52,70 @@ class SmartFleetRadar:
         "tactile",
         "olfactory",
         "motor",
+        "thalamus",
         "seed",
         "monad",
         "shunya",
-        "tag",
-        "storage",
-        "thalamus",
         "wpesetd",
     )
 
+    # Exact-match Software Factory station names (prevents short words like 'on'/'tag' matching unrelated repos)
+    FACTORY_EXACT_NAMES: frozenset[str] = frozenset({
+        "storage",
+        "console",
+        "medicine",
+        "investigation",
+        "choice",
+        "open",
+        "open-code",
+        "open-file",
+        "open-dir",
+        "open-tree",
+        "review",
+        "manifest",
+        "switch",
+        "capsule",
+        "pilot",
+        "verify",
+        "signal",
+        "rollback",
+        "seal",
+        "monitor",
+        "quarantine",
+        "clean",
+        "on",
+        "release",
+        "testing",
+        "cover",
+        "ecosystem-explorer",
+        "tag",
+    })
+
     ECOSYSTEM_TOPICS: frozenset[str] = frozenset({"bodhi-synapse", "bodhi-ai", "bodhi-mesh"})
 
-    # Fallback roster if GitHub API is unreachable or rate-limited
+    SUB_ECOSYSTEM_LABELS: dict[str, str] = {
+        "P1_CONSTITUTION_CONTROL": "Phân hệ 1: Hiến pháp, Bộ gen & Chỉ huy Chủ quyền",
+        "P2_SOFTWARE_FACTORY": "Phân hệ 2: Nhà máy Phần mềm Tự trị (28 Trạm)",
+        "P3_INDUSTRIAL_PIPELINE": "Phân hệ 3: Chuỗi Công nghiệp Tri thức & Tính toán",
+        "P4_NEXUS_CONSTELLATION": "Phân hệ 4: Chòm sao Nexus & Kinh tế Bảo trợ",
+        "P5_SENSORY_SWARM_CORE": "Phân hệ 5: Giác quan, Bầy Nơ-ron & Lõi Tối giản",
+    }
+
     KNOWN_CORE_FLEET: tuple[str, ...] = (
         "contract",
         "atlas",
+        "homeostasis",
+        "genome",
+        "metal",
+        "sieu-xor-node",
         "storage",
+        "console",
         "tag",
+        "open",
         "nexus-08",
-        "nexus-07",
+        "nexus-14",
         "vault",
-        "vault-01",
-        "vault-02",
-        "vault-03",
-        "vault-04",
         "refinery",
-        "refinery-01",
         "forge",
         "distill",
         "golem",
@@ -81,6 +123,7 @@ class SmartFleetRadar:
         "cortex",
         "neuron",
         "retina",
+        "olfactory",
         "seed",
         "monad",
         "shunya",
@@ -93,27 +136,54 @@ class SmartFleetRadar:
         "bodhi.atlas.v3",
     )
 
+    # Active nodes expected to tick on 4h–6h cron schedules vs on-demand factory/reference nodes
+    ON_DEMAND_REPOS: frozenset[str] = FACTORY_EXACT_NAMES - {"tag"} | {"wpesetd-ai"}
+
     @classmethod
     def is_ecosystem_repo(cls, name: str, topics: list[str] | None = None) -> bool:
-        """Returns True if repo belongs to a Bodhi clan or carries a Bodhi topic."""
+        """Returns True if repo belongs to any of the 5 Bodhi sub-ecosystems."""
         if topics:
             lowered_topics = {str(t).lower() for t in topics}
             if lowered_topics & cls.ECOSYSTEM_TOPICS:
                 return True
         clean = name.lower().replace("_", "-")
+        if clean in cls.FACTORY_EXACT_NAMES or clean.startswith("open-"):
+            return True
         tokens = [tok for tok in clean.split("-") if tok]
         for clan in cls.ECOSYSTEM_CLANS:
             if (
                 clean == clan
                 or clean.startswith(f"{clan}-")
                 or re.match(rf"^{re.escape(clan)}\d", clean)
-                or clan in tokens
+                or ("-" not in clan and clan in tokens)
             ):
                 return True
         return False
 
     @classmethod
-    def _build_headers(cls, token: str | None = None, user_agent: str = "Atlas-Smart-Radar/3.0") -> dict[str, str]:
+    def classify_sub_ecosystem(cls, name: str) -> str:
+        """Maps a Bodhi repository to its canonical sub-ecosystem P1..P5."""
+        clean = name.lower().replace("_", "-")
+        if clean in cls.FACTORY_EXACT_NAMES or clean.startswith("open-"):
+            return "P2_SOFTWARE_FACTORY"
+        if clean == "nexus" or clean.startswith("nexus-"):
+            return "P4_NEXUS_CONSTELLATION"
+        if any(clean == p or clean.startswith(f"{p}-") for p in ("contract", "atlas", "homeostasis", "genome", "metal", "sieu-xor")):
+            return "P1_CONSTITUTION_CONTROL"
+        if any(clean == p or clean.startswith(f"{p}-") for p in ("vault", "refinery", "forge", "distill", "golem", "oracle", "cortex")):
+            return "P3_INDUSTRIAL_PIPELINE"
+        return "P5_SENSORY_SWARM_CORE"
+
+    @classmethod
+    def get_node_mode(cls, name: str) -> str:
+        """Returns 'on_demand' for factory/reference stations or 'scheduled' for cron-driven nodes."""
+        clean = name.lower().replace("_", "-")
+        if clean in cls.ON_DEMAND_REPOS or clean.startswith("open-"):
+            return "on_demand"
+        return "scheduled"
+
+    @classmethod
+    def _build_headers(cls, token: str | None = None, user_agent: str = "Atlas-Smart-Radar/3.1") -> dict[str, str]:
         headers = {
             "User-Agent": user_agent,
             "Accept": "application/vnd.github+json",
@@ -173,6 +243,8 @@ class SmartFleetRadar:
                 if cls.is_ecosystem_repo(r["name"], topics=topics):
                     fleet.append({
                         "name": r["name"],
+                        "sub_ecosystem": cls.classify_sub_ecosystem(r["name"]),
+                        "mode": cls.get_node_mode(r["name"]),
                         "branch": r.get("default_branch", "main"),
                         "updated": r.get("updated_at", "Active"),
                         "pushed_at": r.get("pushed_at") or r.get("updated_at", ""),
@@ -188,6 +260,8 @@ class SmartFleetRadar:
             for name in cls.KNOWN_CORE_FLEET:
                 fleet.append({
                     "name": name,
+                    "sub_ecosystem": cls.classify_sub_ecosystem(name),
+                    "mode": cls.get_node_mode(name),
                     "branch": "main",
                     "updated": "Live-Mesh",
                     "pushed_at": "",
@@ -211,7 +285,7 @@ class SmartFleetRadar:
         node: dict[str, Any],
         token: str | None = None,
         now_ts: float | None = None,
-        ttl_hours: float = 4.0,
+        ttl_hours: float = 6.5,
         grace_hours: float = 72.0,
         allow_api_probes: bool = True,
         self_repo_name: str | None = None,
@@ -221,7 +295,10 @@ class SmartFleetRadar:
         name = node["name"]
         is_self = bool(self_repo_name and name.lower() == self_repo_name.lower())
         branch = node.get("branch", "main")
+        mode = node.get("mode") or cls.get_node_mode(name)
         enriched = dict(node)
+        enriched["sub_ecosystem"] = node.get("sub_ecosystem") or cls.classify_sub_ecosystem(name)
+        enriched["mode"] = mode
 
         # 1. Fetch synapse_forward.json via raw.githubusercontent.com (0 REST quota for public repos)
         synapse_data: dict[str, Any] | None = None
@@ -229,7 +306,7 @@ class SmartFleetRadar:
             raw_url = f"https://raw.githubusercontent.com/{owner}/{name}/{branch}/synapse_forward.json"
             s_code, s_payload, _ = cls._http_get_json(
                 raw_url,
-                headers={"User-Agent": "Atlas-Synapse-Probe/3.0"},
+                headers={"User-Agent": "Atlas-Synapse-Probe/3.1"},
                 timeout=4.0,
             )
             if s_code == 200 and isinstance(s_payload, dict):
@@ -252,7 +329,7 @@ class SmartFleetRadar:
             runs_url = f"https://api.github.com/repos/{owner}/{name}/actions/runs?per_page=3"
             r_code, r_payload, r_headers = cls._http_get_json(
                 runs_url,
-                headers=cls._build_headers(token=token, user_agent="Atlas-CI-Probe/3.0"),
+                headers=cls._build_headers(token=token, user_agent="Atlas-CI-Probe/3.1"),
                 timeout=5.0,
             )
             if "x-ratelimit-remaining" in r_headers:
@@ -320,14 +397,20 @@ class SmartFleetRadar:
                 age_hours = None
 
         enriched["age_hours"] = round(age_hours, 2) if age_hours is not None else None
-        enriched["ttl_ok"] = (age_hours is not None) and (age_hours <= ttl_hours)
-        enriched["is_ghost"] = (age_hours is not None) and (age_hours > grace_hours)
+        if mode == "on_demand":
+            enriched["ttl_ok"] = True
+            enriched["is_ghost"] = False
+        else:
+            enriched["ttl_ok"] = (age_hours is not None) and (age_hours <= ttl_hours)
+            enriched["is_ghost"] = (age_hours is not None) and (age_hours > grace_hours)
 
         # 4. Assign real health classification
         if ci_state == "failure":
             health = "🔴 CI_FAIL"
         elif ci_state in {"queued", "in_progress", "waiting", "pending"}:
             health = "🟡 RUNNING"
+        elif mode == "on_demand":
+            health = "🟢 STANDBY_READY"
         elif enriched["is_ghost"]:
             health = "⚪ GHOST"
         elif age_hours is not None and age_hours > ttl_hours:
@@ -347,7 +430,7 @@ class SmartFleetRadar:
         fleet: list[dict[str, Any]],
         token: str | None = None,
         rate_info: dict[str, Any] | None = None,
-        max_workers: int = 8,
+        max_workers: int = 10,
         now_ts: float | None = None,
         self_repo_name: str | None = None,
     ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
@@ -355,11 +438,10 @@ class SmartFleetRadar:
         now = now_ts if now_ts is not None else datetime.now(timezone.utc).timestamp()
         rate = dict(rate_info or {"remaining": None, "limit": None, "source": "github_api"})
 
-        # Skip per-repo API probes if unauthenticated and low on rate limit
         allow_api = True
         if rate.get("source") == "fallback_core_roster":
             allow_api = False
-        elif rate.get("remaining") is not None and int(rate["remaining"]) < len(fleet) + 10:
+        elif rate.get("remaining") is not None and int(rate["remaining"]) < len(fleet) + 15:
             allow_api = False
 
         results: list[dict[str, Any]] = []
@@ -371,7 +453,7 @@ class SmartFleetRadar:
                     node,
                     token,
                     now,
-                    4.0,
+                    6.5,
                     72.0,
                     allow_api,
                     self_repo_name,
@@ -386,7 +468,7 @@ class SmartFleetRadar:
                         rate["remaining"] = rem
                 results.append(enriched)
 
-        results.sort(key=lambda x: x["name"])
+        results.sort(key=lambda x: (x.get("sub_ecosystem", "Z"), x["name"]))
         return results, rate
 
     @classmethod
@@ -404,7 +486,7 @@ class SmartFleetRadar:
         else:
             sig_list = tuple(signatures)
 
-        headers = cls._build_headers(token=token, user_agent="Atlas-Shadow-Hunter/3.0")
+        headers = cls._build_headers(token=token, user_agent="Atlas-Shadow-Hunter/3.1")
         seen: set[str] = set()
         shadows: list[dict[str, str]] = []
         owner_prefix = f"{owner.lower()}/"
