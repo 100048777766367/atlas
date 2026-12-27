@@ -5,57 +5,55 @@ on:
     branches: [ main, master ]
   workflow_dispatch:
   schedule:
-    # Tự động tuần tra và vẽ bản đồ mỗi 4 tiếng
+    # Tự động tuần tra và đo kiểm cân bằng nội môi thực mỗi 4 tiếng
     - cron: '0 */4 * * *'
 
 permissions:
   contents: write
 
+concurrency:
+  group: atlas-homeostasis-sync
+  cancel-in-progress: false
+
 jobs:
   run-atlas:
     runs-on: ubuntu-latest
     steps:
-      # BƯỚC 1: KÉO MÃ NGUỒN BẰNG LINUX SHELL GỐC
       - name: Kéo mã nguồn Atlas
-        run: |
-          git clone --depth 1 https://github.com/${{ github.repository }}.git .
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
 
-      # BƯỚC 2: HẠ TẦNG CI/CD MỚI NHẤT V7 & PYTHON 3.14
       - name: Thiết lập môi trường Python 3.14
         uses: actions/setup-python@v7
         with:
           python-version: '3.14'
 
-      # BƯỚC 3: VẬN HÀNH ĐÀI CHỈ HUY (TRUYỀN TOKEN MỞ KHÓA 5.000 LƯỢT API/GIỜ)
-      - name: Vận hành Đài Chỉ Huy Atlas
+      - name: Vận hành Đài Chỉ Huy Atlas v3.0 (Real Homeostasis)
         env:
           REPO_OWNER: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python kernel.py
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: python -B kernel.py
 
-      # BƯỚC 4: LƯU BẢN ĐỒ VÀ MẶT TIỀN README.MD VÀO GIT BỌC THÉP
-      - name: Lưu bản đồ số và vết tích lên Git
+      - name: Lưu bản đồ số, báo cáo sức khỏe và mặt tiền README.md lên Git
         run: |
           git config --global user.name "Atlas-Homeostasis-Bot"
           git config --global user.email "bot@atlas.command"
-          
-          # Cấp token an toàn cho chính repo này (miễn nhiễm lỗi 128)
+
           git remote set-url origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
-          
-          # Tự động nhận diện nhánh đích (main hoặc master)
+
           TARGET_BRANCH=$(git rev-parse --abbrev-ref HEAD)
           [ "$TARGET_BRANCH" = "HEAD" ] || [ -z "$TARGET_BRANCH" ] && TARGET_BRANCH="main"
 
           git fetch origin "$TARGET_BRANCH"
           git reset origin/"$TARGET_BRANCH"
-          
-          # Stage toàn bộ bản đồ sống và mặt tiền README.md
+
           git add -A
-          
-          # Commit có cờ [skip ci] để chống vòng lặp vô tận
+
           if ! git diff --staged --quiet; then
-            git commit -m "🗺️ [Atlas Homeostasis] Kiểm toán 12 ngoại lệ & Cập nhật bản đồ mặt tiền #(1+N) [skip ci]"
-            git push origin "$TARGET_BRANCH"
+            git commit -m "🗺️ [Atlas Homeostasis v3.0] Kiểm toán 12 ngoại lệ thực & Cập nhật bản đồ mặt tiền #(1+N) [skip ci]"
+            git push origin "HEAD:$TARGET_BRANCH"
           else
             echo "Toàn đàn tĩnh lặng, không có biến thiên mới."
           fi
