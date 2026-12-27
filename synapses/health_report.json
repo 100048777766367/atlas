@@ -1,12 +1,12 @@
 {
     "contract": "bodhi.atlas.health.v3",
-    "epoch": 163,
-    "timestamp": 1798400185,
+    "epoch": 164,
+    "timestamp": 1798403275,
     "health_score": 88.3,
     "summary": {
         "total_nodes": 55,
-        "healthy_nodes": 17,
-        "stale_ttl_nodes": 33,
+        "healthy_nodes": 8,
+        "stale_ttl_nodes": 42,
         "running_nodes": 1,
         "failing_nodes": [],
         "ghost_nodes": [
@@ -15,9 +15,7 @@
             "nexus-vault",
             "retina-evolved"
         ],
-        "lazarus_nodes": [
-            "cortex"
-        ],
+        "lazarus_nodes": [],
         "byzantine_outliers": [
             "Wpesetd-AI",
             "distill-01",
@@ -25,7 +23,7 @@
             "retina-evolved"
         ],
         "synapse_coverage_pct": 76.4,
-        "ttl_fresh_pct": 32.7,
+        "ttl_fresh_pct": 16.4,
         "rule_score": 83.3,
         "ci_healthy_ratio": 100.0
     },
@@ -33,13 +31,13 @@
         "contract": "🟠 STALE (Quá TTL 4h)",
         "tag": "🟡 RUNNING",
         "storage": "🟠 STALE (Quá TTL 4h)",
-        "nexus-08": "🟢 ONLINE",
+        "nexus-08": "🟠 STALE (Quá TTL 4h)",
         "vault": "🟠 STALE (Quá TTL 4h)",
         "refinery": "🟠 STALE (Quá TTL 4h)",
         "forge": "🟢 ONLINE",
-        "distill": "🟢 ONLINE",
+        "distill": "🟠 STALE (Quá TTL 4h)",
         "golem": "🟠 STALE (Quá TTL 4h)",
-        "oracle": "🟢 ONLINE",
+        "oracle": "🟠 STALE (Quá TTL 4h)",
         "cortex": "🟢 ONLINE",
         "atlas": "🟢 ONLINE"
     },
@@ -56,7 +54,7 @@
             "case": "Nút Hồi sinh (Lazarus)",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Đã cấp chứng chỉ hồi sinh cho 1 nút: cortex"
+            "desc": "Sẵn sàng cấp chứng chỉ hồi sinh (0 nút vừa phục hồi)"
         },
         {
             "id": 3,
@@ -70,7 +68,7 @@
             "case": "Đói quặng / Delta-CID",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "9 nút có CID hợp lệ (2 nút biến thiên Delta-CID)"
+            "desc": "9 nút có CID hợp lệ (1 nút biến thiên Delta-CID)"
         },
         {
             "id": 5,
@@ -91,7 +89,7 @@
             "case": "Khai khống FLOPS / Lò đúc",
             "level": "WARN",
             "status": "🟡 CẢNH BÁO",
-            "desc": "Chuỗi tính toán ngủ đông/quá TTL: golem"
+            "desc": "Chuỗi tính toán ngủ đông/quá TTL: distill, golem, oracle"
         },
         {
             "id": 8,
@@ -105,7 +103,7 @@
             "case": "Quá nhiệt / Hạn mức API",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Chu kỳ quét 7.3s | Hạn mức API còn 4886"
+            "desc": "Chu kỳ quét 5.7s | Hạn mức API còn 4943"
         },
         {
             "id": 10,
@@ -119,7 +117,7 @@
             "case": "Chỉ thị hết hạn (TTL = 4h)",
             "level": "WARN",
             "status": "🟡 CẢNH BÁO",
-            "desc": "18/55 nút (33%) trong TTL 4h; 37 nút quá hạn"
+            "desc": "9/55 nút (16%) trong TTL 4h; 46 nút quá hạn"
         },
         {
             "id": 12,
@@ -130,7 +128,7 @@
         }
     ],
     "rate_limit": {
-        "remaining": 4886,
+        "remaining": 4943,
         "limit": 5000,
         "source": "github_api"
     }
