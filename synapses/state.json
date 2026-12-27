@@ -1,10 +1,28 @@
 {
-    "generation_epoch": 164,
-    "last_t": 1798403275,
-    "quantum_cid": "2e77004301ff27b79c5f85eec846af07ef7822cfae169853c409120832858000e1e1b5567b26c0c77073821286e5085a4441635e3b4eb0f430f6d4445e57363f",
-    "health_score": 88.3,
-    "total_nodes": 55,
+    "generation_epoch": 165,
+    "last_t": 1798409739,
+    "quantum_cid": "f73eac7019faf8454d279274a7cfb8bb98f8b5d694e50b01d070d65fe8257d58b0c2c0ea751149b82d92404c642ccf553839dff6faf2aaf5bd7c3c65d0db2779",
+    "health_score": 94.2,
+    "high_water_mark": {
+        "best_health_score": 94.2,
+        "best_ci_healthy_ratio": 100.0,
+        "best_total_nodes": 85,
+        "best_epoch": 165,
+        "delta_from_peak": 0.0,
+        "trend": "📈 NEW_PEAK (Phá đỉnh tiến hóa)"
+    },
+    "history": [
+        {
+            "epoch": 165,
+            "timestamp": 1798409739,
+            "health_score": 94.2,
+            "high_water_mark": 94.2,
+            "ci_healthy_ratio": 100.0,
+            "total_nodes": 85
+        }
+    ],
+    "total_nodes": 85,
     "failing_nodes": 0,
-    "ghost_nodes": 4,
+    "ghost_nodes": 3,
     "status": "atlas_active"
 }

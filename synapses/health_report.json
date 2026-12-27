@@ -1,43 +1,109 @@
 {
-    "contract": "bodhi.atlas.health.v3",
-    "epoch": 164,
-    "timestamp": 1798403275,
-    "health_score": 88.3,
+    "contract": "bodhi.atlas.health.v3.1",
+    "epoch": 165,
+    "timestamp": 1798409739,
+    "health_score": 94.2,
+    "high_water_mark": {
+        "best_health_score": 94.2,
+        "best_ci_healthy_ratio": 100.0,
+        "best_total_nodes": 85,
+        "best_epoch": 165,
+        "delta_from_peak": 0.0,
+        "trend": "📈 NEW_PEAK (Phá đỉnh tiến hóa)"
+    },
+    "history": [
+        {
+            "epoch": 165,
+            "timestamp": 1798409739,
+            "health_score": 94.2,
+            "high_water_mark": 94.2,
+            "ci_healthy_ratio": 100.0,
+            "total_nodes": 85
+        }
+    ],
     "summary": {
-        "total_nodes": 55,
-        "healthy_nodes": 8,
-        "stale_ttl_nodes": 42,
+        "total_nodes": 85,
+        "scheduled_nodes": 57,
+        "on_demand_nodes": 28,
+        "healthy_nodes": 47,
+        "standby_ready_nodes": 28,
+        "stale_ttl_nodes": 6,
         "running_nodes": 1,
         "failing_nodes": [],
         "ghost_nodes": [
-            "Wpesetd-AI",
             "distill-01",
             "nexus-vault",
             "retina-evolved"
         ],
-        "lazarus_nodes": [],
+        "lazarus_nodes": [
+            "Wpesetd-AI"
+        ],
         "byzantine_outliers": [
-            "Wpesetd-AI",
             "distill-01",
             "nexus-vault",
             "retina-evolved"
         ],
-        "synapse_coverage_pct": 76.4,
-        "ttl_fresh_pct": 16.4,
-        "rule_score": 83.3,
-        "ci_healthy_ratio": 100.0
+        "synapse_coverage_pct": 78.9,
+        "ttl_fresh_pct": 84.2,
+        "rule_score": 91.7,
+        "ci_healthy_ratio": 100.0,
+        "sub_ecosystems": {
+            "P1_CONSTITUTION_CONTROL": {
+                "total": 7,
+                "healthy": 7,
+                "stale": 0,
+                "running": 0,
+                "failing": 0,
+                "ghost": 0
+            },
+            "P2_SOFTWARE_FACTORY": {
+                "total": 28,
+                "healthy": 27,
+                "stale": 0,
+                "running": 1,
+                "failing": 0,
+                "ghost": 0
+            },
+            "P3_INDUSTRIAL_PIPELINE": {
+                "total": 13,
+                "healthy": 12,
+                "stale": 0,
+                "running": 0,
+                "failing": 0,
+                "ghost": 1
+            },
+            "P4_NEXUS_CONSTELLATION": {
+                "total": 19,
+                "healthy": 15,
+                "stale": 3,
+                "running": 0,
+                "failing": 0,
+                "ghost": 1
+            },
+            "P5_SENSORY_SWARM_CORE": {
+                "total": 18,
+                "healthy": 14,
+                "stale": 3,
+                "running": 0,
+                "failing": 0,
+                "ghost": 1
+            }
+        }
     },
     "pipeline_integrity": {
-        "contract": "🟠 STALE (Quá TTL 4h)",
+        "contract": "🟢 ONLINE",
+        "open": "🟢 READY (On-Demand)",
         "tag": "🟡 RUNNING",
-        "storage": "🟠 STALE (Quá TTL 4h)",
-        "nexus-08": "🟠 STALE (Quá TTL 4h)",
-        "vault": "🟠 STALE (Quá TTL 4h)",
-        "refinery": "🟠 STALE (Quá TTL 4h)",
+        "storage": "🟢 READY (On-Demand)",
+        "console": "🟢 READY (On-Demand)",
+        "nexus-08": "🟢 ONLINE",
+        "nexus-14": "🟢 ONLINE",
+        "vault": "🟢 ONLINE",
+        "refinery": "🟢 ONLINE",
         "forge": "🟢 ONLINE",
-        "distill": "🟠 STALE (Quá TTL 4h)",
-        "golem": "🟠 STALE (Quá TTL 4h)",
-        "oracle": "🟠 STALE (Quá TTL 4h)",
+        "distill": "🟢 ONLINE",
+        "golem": "🟢 ONLINE",
+        "oracle": "🟢 ONLINE",
         "cortex": "🟢 ONLINE",
         "atlas": "🟢 ONLINE"
     },
@@ -47,14 +113,14 @@
             "case": "Nút Ma chập chờn (>72h)",
             "level": "WARN",
             "status": "🟡 CẢNH BÁO",
-            "desc": "4/55 nút ngủ đông (>72h): Wpesetd-AI, distill-01, nexus-vault, retina-evolved"
+            "desc": "3/57 nút ngủ đông (>72h): distill-01, nexus-vault, retina-evolved"
         },
         {
             "id": 2,
             "case": "Nút Hồi sinh (Lazarus)",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Sẵn sàng cấp chứng chỉ hồi sinh (0 nút vừa phục hồi)"
+            "desc": "Đã cấp chứng chỉ hồi sinh cho 1 nút: Wpesetd-AI"
         },
         {
             "id": 3,
@@ -68,14 +134,14 @@
             "case": "Đói quặng / Delta-CID",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "9 nút có CID hợp lệ (1 nút biến thiên Delta-CID)"
+            "desc": "11 nút có CID hợp lệ (9 nút biến thiên Delta-CID)"
         },
         {
             "id": 5,
             "case": "Chân lý đối kháng (MAD/CI)",
             "level": "WARN",
             "status": "🟡 CẢNH BÁO",
-            "desc": "4 nút ngoại lai thời gian (MAD > 3σ)"
+            "desc": "3 nút ngoại lai thời gian (MAD > 3σ)"
         },
         {
             "id": 6,
@@ -87,9 +153,9 @@
         {
             "id": 7,
             "case": "Khai khống FLOPS / Lò đúc",
-            "level": "WARN",
-            "status": "🟡 CẢNH BÁO",
-            "desc": "Chuỗi tính toán ngủ đông/quá TTL: distill, golem, oracle"
+            "level": "PASS",
+            "status": "🟢 AN TOÀN",
+            "desc": "Chuỗi tính toán (forge/distill/golem/oracle) đều ONLINE"
         },
         {
             "id": 8,
@@ -103,21 +169,21 @@
             "case": "Quá nhiệt / Hạn mức API",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Chu kỳ quét 5.7s | Hạn mức API còn 4943"
+            "desc": "Chu kỳ quét 4.6s | Hạn mức API còn 4913"
         },
         {
             "id": 10,
             "case": "Hành động điếc (Synapse ACK)",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "42/55 nút (76%) phát sóng synapse_forward.json hợp lệ"
+            "desc": "45/57 nút cron (79%) phát sóng synapse_forward.json"
         },
         {
             "id": 11,
-            "case": "Chỉ thị hết hạn (TTL = 4h)",
-            "level": "WARN",
-            "status": "🟡 CẢNH BÁO",
-            "desc": "9/55 nút (16%) trong TTL 4h; 46 nút quá hạn"
+            "case": "Chỉ thị hết hạn (TTL 6.5h)",
+            "level": "PASS",
+            "status": "🟢 AN TOÀN",
+            "desc": "48/57 nút cron (84%) còn hạn TTL <= 6.5h"
         },
         {
             "id": 12,
@@ -128,7 +194,7 @@
         }
     ],
     "rate_limit": {
-        "remaining": 4943,
+        "remaining": 4913,
         "limit": 5000,
         "source": "github_api"
     }
