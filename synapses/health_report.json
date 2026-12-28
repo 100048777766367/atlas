@@ -1,7 +1,7 @@
 {
     "contract": "bodhi.atlas.health.v3.1",
-    "epoch": 167,
-    "timestamp": 1798418480,
+    "epoch": 168,
+    "timestamp": 1798443112,
     "health_score": 100.0,
     "high_water_mark": {
         "best_health_score": 100.0,
@@ -9,7 +9,7 @@
         "best_total_nodes": 85,
         "best_epoch": 167,
         "delta_from_peak": 0.0,
-        "trend": "📈 NEW_PEAK (Phá đỉnh tiến hóa)"
+        "trend": "➡️ AT_PEAK (Giữ vững đỉnh)"
     },
     "history": [
         {
@@ -35,26 +35,30 @@
             "high_water_mark": 100.0,
             "ci_healthy_ratio": 100.0,
             "total_nodes": 85
+        },
+        {
+            "epoch": 168,
+            "timestamp": 1798443112,
+            "health_score": 100.0,
+            "high_water_mark": 100.0,
+            "ci_healthy_ratio": 100.0,
+            "total_nodes": 85
         }
     ],
     "summary": {
         "total_nodes": 85,
         "scheduled_nodes": 57,
         "on_demand_nodes": 28,
-        "healthy_nodes": 55,
-        "standby_ready_nodes": 28,
-        "stale_ttl_nodes": 1,
-        "running_nodes": 1,
+        "healthy_nodes": 50,
+        "standby_ready_nodes": 27,
+        "stale_ttl_nodes": 6,
+        "running_nodes": 2,
         "failing_nodes": [],
         "ghost_nodes": [],
-        "lazarus_nodes": [
-            "distill-01",
-            "nexus-vault",
-            "retina-evolved"
-        ],
+        "lazarus_nodes": [],
         "byzantine_outliers": [],
         "synapse_coverage_pct": 84.2,
-        "ttl_fresh_pct": 98.2,
+        "ttl_fresh_pct": 87.7,
         "rule_score": 100.0,
         "ci_healthy_ratio": 100.0,
         "sub_ecosystems": {
@@ -68,32 +72,32 @@
             },
             "P2_SOFTWARE_FACTORY": {
                 "total": 28,
-                "healthy": 27,
+                "healthy": 26,
                 "stale": 0,
-                "running": 1,
+                "running": 2,
                 "failing": 0,
                 "ghost": 0
             },
             "P3_INDUSTRIAL_PIPELINE": {
                 "total": 13,
-                "healthy": 13,
-                "stale": 0,
+                "healthy": 12,
+                "stale": 1,
                 "running": 0,
                 "failing": 0,
                 "ghost": 0
             },
             "P4_NEXUS_CONSTELLATION": {
                 "total": 19,
-                "healthy": 18,
-                "stale": 1,
+                "healthy": 16,
+                "stale": 3,
                 "running": 0,
                 "failing": 0,
                 "ghost": 0
             },
             "P5_SENSORY_SWARM_CORE": {
                 "total": 18,
-                "healthy": 18,
-                "stale": 0,
+                "healthy": 16,
+                "stale": 2,
                 "running": 0,
                 "failing": 0,
                 "ghost": 0
@@ -105,7 +109,7 @@
         "open": "🟢 READY (On-Demand)",
         "tag": "🟡 RUNNING",
         "storage": "🟢 READY (On-Demand)",
-        "console": "🟢 READY (On-Demand)",
+        "console": "🟡 RUNNING",
         "nexus-08": "🟢 ONLINE",
         "nexus-14": "🟢 ONLINE",
         "vault": "🟢 ONLINE",
@@ -130,7 +134,7 @@
             "case": "Nút Hồi sinh (Lazarus)",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Đã cấp chứng chỉ hồi sinh cho 3 nút: distill-01, nexus-vault, retina-evolved"
+            "desc": "Sẵn sàng cấp chứng chỉ hồi sinh (0 nút vừa phục hồi)"
         },
         {
             "id": 3,
@@ -144,7 +148,7 @@
             "case": "Đói quặng / Delta-CID",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "17 nút có CID hợp lệ (1 nút biến thiên Delta-CID)"
+            "desc": "17 nút có CID hợp lệ (13 nút biến thiên Delta-CID)"
         },
         {
             "id": 5,
@@ -179,7 +183,7 @@
             "case": "Quá nhiệt / Hạn mức API",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Chu kỳ quét 6.6s | Hạn mức API còn 4913"
+            "desc": "Chu kỳ quét 8.5s | Hạn mức API còn 4913"
         },
         {
             "id": 10,
@@ -193,7 +197,7 @@
             "case": "Chỉ thị hết hạn (TTL 6.5h)",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "56/57 nút cron (98%) còn hạn TTL <= 6.5h"
+            "desc": "50/57 nút cron (88%) còn hạn TTL <= 6.5h"
         },
         {
             "id": 12,
