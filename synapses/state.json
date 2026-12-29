@@ -1,15 +1,15 @@
 {
-    "generation_epoch": 171,
-    "last_t": 1798506217,
-    "quantum_cid": "098f9cdabc3604203edddcc44fee92916cebf691f1a393224bc9d5dc2f68927e671f79c9652504663d8bed4f5b1120321e9b2f25b59425f26680c82351914286",
-    "health_score": 100.0,
+    "generation_epoch": 172,
+    "last_t": 1798514259,
+    "quantum_cid": "1c379ba14a77977b54a84c1c214c990f4b394092a438ce0270889e8dd473f4865a2359a891e84f198560f301c98d664aeeec4cd701e286240a3ba090c1d6b91a",
+    "health_score": 96.7,
     "high_water_mark": {
         "best_health_score": 100.0,
         "best_ci_healthy_ratio": 100.0,
         "best_total_nodes": 85,
         "best_epoch": 167,
-        "delta_from_peak": 0.0,
-        "trend": "➡️ AT_PEAK (Giữ vững đỉnh)"
+        "delta_from_peak": -3.3,
+        "trend": "🟡 MINOR_DIP (-3.3%)"
     },
     "history": [
         {
@@ -67,10 +67,18 @@
             "high_water_mark": 100.0,
             "ci_healthy_ratio": 100.0,
             "total_nodes": 85
+        },
+        {
+            "epoch": 172,
+            "timestamp": 1798514259,
+            "health_score": 96.7,
+            "high_water_mark": 100.0,
+            "ci_healthy_ratio": 98.8,
+            "total_nodes": 85
         }
     ],
     "total_nodes": 85,
-    "failing_nodes": 0,
+    "failing_nodes": 1,
     "ghost_nodes": 0,
     "status": "atlas_active"
 }

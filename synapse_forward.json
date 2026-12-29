@@ -1,9 +1,9 @@
 {
     "contract": "bodhi.atlas.v3.1",
     "identity": "100048777766367/atlas",
-    "epoch": 171,
-    "timestamp": 1798506217,
-    "health_score": 100.0,
+    "epoch": 172,
+    "timestamp": 1798514259,
+    "health_score": 96.7,
     "high_water_mark": 100.0,
-    "cid": "098f9cdabc3604203edddcc44fee92916cebf691f1a393224bc9d5dc2f68927e671f79c9652504663d8bed4f5b1120321e9b2f25b59425f26680c82351914286"
+    "cid": "1c379ba14a77977b54a84c1c214c990f4b394092a438ce0270889e8dd473f4865a2359a891e84f198560f301c98d664aeeec4cd701e286240a3ba090c1d6b91a"
 }
