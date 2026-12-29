@@ -1,15 +1,15 @@
 {
     "contract": "bodhi.atlas.health.v3.1",
-    "epoch": 172,
-    "timestamp": 1798514259,
-    "health_score": 96.7,
+    "epoch": 173,
+    "timestamp": 1798549846,
+    "health_score": 100.0,
     "high_water_mark": {
         "best_health_score": 100.0,
         "best_ci_healthy_ratio": 100.0,
         "best_total_nodes": 85,
         "best_epoch": 167,
-        "delta_from_peak": -3.3,
-        "trend": "🟡 MINOR_DIP (-3.3%)"
+        "delta_from_peak": 0.0,
+        "trend": "➡️ AT_PEAK (Giữ vững đỉnh)"
     },
     "history": [
         {
@@ -75,26 +75,34 @@
             "high_water_mark": 100.0,
             "ci_healthy_ratio": 98.8,
             "total_nodes": 85
+        },
+        {
+            "epoch": 173,
+            "timestamp": 1798549846,
+            "health_score": 100.0,
+            "high_water_mark": 100.0,
+            "ci_healthy_ratio": 100.0,
+            "total_nodes": 85
         }
     ],
     "summary": {
         "total_nodes": 85,
         "scheduled_nodes": 57,
         "on_demand_nodes": 28,
-        "healthy_nodes": 55,
-        "standby_ready_nodes": 26,
-        "stale_ttl_nodes": 2,
-        "running_nodes": 1,
-        "failing_nodes": [
+        "healthy_nodes": 52,
+        "standby_ready_nodes": 28,
+        "stale_ttl_nodes": 5,
+        "running_nodes": 0,
+        "failing_nodes": [],
+        "ghost_nodes": [],
+        "lazarus_nodes": [
             "ecosystem-explorer"
         ],
-        "ghost_nodes": [],
-        "lazarus_nodes": [],
         "byzantine_outliers": [],
-        "synapse_coverage_pct": 84.2,
-        "ttl_fresh_pct": 96.5,
-        "rule_score": 95.8,
-        "ci_healthy_ratio": 98.8,
+        "synapse_coverage_pct": 86.0,
+        "ttl_fresh_pct": 91.2,
+        "rule_score": 100.0,
+        "ci_healthy_ratio": 100.0,
         "sub_ecosystems": {
             "P1_CONSTITUTION_CONTROL": {
                 "total": 7,
@@ -106,10 +114,10 @@
             },
             "P2_SOFTWARE_FACTORY": {
                 "total": 28,
-                "healthy": 26,
+                "healthy": 28,
                 "stale": 0,
-                "running": 1,
-                "failing": 1,
+                "running": 0,
+                "failing": 0,
                 "ghost": 0
             },
             "P3_INDUSTRIAL_PIPELINE": {
@@ -130,8 +138,8 @@
             },
             "P5_SENSORY_SWARM_CORE": {
                 "total": 18,
-                "healthy": 18,
-                "stale": 0,
+                "healthy": 15,
+                "stale": 3,
                 "running": 0,
                 "failing": 0,
                 "ghost": 0
@@ -143,7 +151,7 @@
         "open": "🟢 READY (On-Demand)",
         "tag": "🟢 ONLINE",
         "storage": "🟢 READY (On-Demand)",
-        "console": "🟡 RUNNING",
+        "console": "🟢 READY (On-Demand)",
         "nexus-08": "🟢 ONLINE",
         "nexus-14": "🟢 ONLINE",
         "vault": "🟢 ONLINE",
@@ -168,7 +176,7 @@
             "case": "Nút Hồi sinh (Lazarus)",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Sẵn sàng cấp chứng chỉ hồi sinh (0 nút vừa phục hồi)"
+            "desc": "Đã cấp chứng chỉ hồi sinh cho 1 nút: ecosystem-explorer"
         },
         {
             "id": 3,
@@ -182,14 +190,14 @@
             "case": "Đói quặng / Delta-CID",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "28 nút có CID hợp lệ (12 nút biến thiên Delta-CID)"
+            "desc": "28 nút có CID hợp lệ (27 nút biến thiên Delta-CID)"
         },
         {
             "id": 5,
             "case": "Chân lý đối kháng (MAD/CI)",
-            "level": "WARN",
-            "status": "🟡 CẢNH BÁO",
-            "desc": "1 nút lỗi CI (ecosystem-explorer); 0 ngoại lai MAD"
+            "level": "PASS",
+            "status": "🟢 AN TOÀN",
+            "desc": "0 nút dị biệt Byzantine (MAD <= 3σ, 0 CI fail)"
         },
         {
             "id": 6,
@@ -217,21 +225,21 @@
             "case": "Quá nhiệt / Hạn mức API",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Chu kỳ quét 9.5s | Hạn mức API còn 4913"
+            "desc": "Chu kỳ quét 7.1s | Hạn mức API còn 4915"
         },
         {
             "id": 10,
             "case": "Hành động điếc (Synapse ACK)",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "48/57 nút cron (84%) phát sóng synapse_forward.json"
+            "desc": "49/57 nút cron (86%) phát sóng synapse_forward.json"
         },
         {
             "id": 11,
             "case": "Chỉ thị hết hạn (TTL 6.5h)",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "55/57 nút cron (96%) còn hạn TTL <= 6.5h"
+            "desc": "52/57 nút cron (91%) còn hạn TTL <= 6.5h"
         },
         {
             "id": 12,
@@ -242,7 +250,7 @@
         }
     ],
     "rate_limit": {
-        "remaining": 4913,
+        "remaining": 4915,
         "limit": 5000,
         "source": "github_api"
     }
