@@ -1,15 +1,15 @@
 {
     "contract": "bodhi.atlas.health.v3.1",
-    "epoch": 169,
-    "timestamp": 1798486191,
-    "health_score": 97.1,
+    "epoch": 170,
+    "timestamp": 1798504474,
+    "health_score": 100.0,
     "high_water_mark": {
         "best_health_score": 100.0,
         "best_ci_healthy_ratio": 100.0,
         "best_total_nodes": 85,
         "best_epoch": 167,
-        "delta_from_peak": -2.9,
-        "trend": "🟡 MINOR_DIP (-2.9%)"
+        "delta_from_peak": 0.0,
+        "trend": "➡️ AT_PEAK (Giữ vững đỉnh)"
     },
     "history": [
         {
@@ -51,23 +51,31 @@
             "high_water_mark": 100.0,
             "ci_healthy_ratio": 100.0,
             "total_nodes": 85
+        },
+        {
+            "epoch": 170,
+            "timestamp": 1798504474,
+            "health_score": 100.0,
+            "high_water_mark": 100.0,
+            "ci_healthy_ratio": 100.0,
+            "total_nodes": 85
         }
     ],
     "summary": {
         "total_nodes": 85,
         "scheduled_nodes": 57,
         "on_demand_nodes": 28,
-        "healthy_nodes": 46,
+        "healthy_nodes": 50,
         "standby_ready_nodes": 28,
-        "stale_ttl_nodes": 10,
+        "stale_ttl_nodes": 6,
         "running_nodes": 1,
         "failing_nodes": [],
         "ghost_nodes": [],
         "lazarus_nodes": [],
         "byzantine_outliers": [],
-        "synapse_coverage_pct": 66.7,
-        "ttl_fresh_pct": 80.7,
-        "rule_score": 95.8,
+        "synapse_coverage_pct": 86.0,
+        "ttl_fresh_pct": 87.7,
+        "rule_score": 100.0,
         "ci_healthy_ratio": 100.0,
         "sub_ecosystems": {
             "P1_CONSTITUTION_CONTROL": {
@@ -88,24 +96,24 @@
             },
             "P3_INDUSTRIAL_PIPELINE": {
                 "total": 13,
-                "healthy": 13,
-                "stale": 0,
+                "healthy": 12,
+                "stale": 1,
                 "running": 0,
                 "failing": 0,
                 "ghost": 0
             },
             "P4_NEXUS_CONSTELLATION": {
                 "total": 19,
-                "healthy": 15,
-                "stale": 4,
+                "healthy": 17,
+                "stale": 2,
                 "running": 0,
                 "failing": 0,
                 "ghost": 0
             },
             "P5_SENSORY_SWARM_CORE": {
                 "total": 18,
-                "healthy": 12,
-                "stale": 6,
+                "healthy": 15,
+                "stale": 3,
                 "running": 0,
                 "failing": 0,
                 "ghost": 0
@@ -156,7 +164,7 @@
             "case": "Đói quặng / Delta-CID",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "14 nút có CID hợp lệ (12 nút biến thiên Delta-CID)"
+            "desc": "18 nút có CID hợp lệ (4 nút biến thiên Delta-CID)"
         },
         {
             "id": 5,
@@ -191,21 +199,21 @@
             "case": "Quá nhiệt / Hạn mức API",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Chu kỳ quét 10.9s | Hạn mức API còn 4913"
+            "desc": "Chu kỳ quét 6.5s | Hạn mức API còn 4913"
         },
         {
             "id": 10,
             "case": "Hành động điếc (Synapse ACK)",
-            "level": "WARN",
-            "status": "🟡 CẢNH BÁO",
-            "desc": "Chỉ 38/57 nút cron (67%) có synapse_forward.json"
+            "level": "PASS",
+            "status": "🟢 AN TOÀN",
+            "desc": "49/57 nút cron (86%) phát sóng synapse_forward.json"
         },
         {
             "id": 11,
             "case": "Chỉ thị hết hạn (TTL 6.5h)",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "46/57 nút cron (81%) còn hạn TTL <= 6.5h"
+            "desc": "50/57 nút cron (88%) còn hạn TTL <= 6.5h"
         },
         {
             "id": 12,
