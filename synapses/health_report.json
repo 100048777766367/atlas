@@ -1,7 +1,7 @@
 {
     "contract": "bodhi.atlas.health.v3.1",
-    "epoch": 175,
-    "timestamp": 1798615533,
+    "epoch": 176,
+    "timestamp": 1798648744,
     "health_score": 94.2,
     "high_water_mark": {
         "best_health_score": 100.0,
@@ -99,15 +99,23 @@
             "high_water_mark": 100.0,
             "ci_healthy_ratio": 100.0,
             "total_nodes": 85
+        },
+        {
+            "epoch": 176,
+            "timestamp": 1798648744,
+            "health_score": 94.2,
+            "high_water_mark": 100.0,
+            "ci_healthy_ratio": 100.0,
+            "total_nodes": 85
         }
     ],
     "summary": {
         "total_nodes": 85,
         "scheduled_nodes": 57,
         "on_demand_nodes": 28,
-        "healthy_nodes": 54,
+        "healthy_nodes": 49,
         "standby_ready_nodes": 27,
-        "stale_ttl_nodes": 1,
+        "stale_ttl_nodes": 6,
         "running_nodes": 2,
         "failing_nodes": [],
         "ghost_nodes": [
@@ -118,7 +126,7 @@
             "nexus-lottery"
         ],
         "synapse_coverage_pct": 86.0,
-        "ttl_fresh_pct": 96.5,
+        "ttl_fresh_pct": 87.7,
         "rule_score": 91.7,
         "ci_healthy_ratio": 100.0,
         "sub_ecosystems": {
@@ -148,16 +156,16 @@
             },
             "P4_NEXUS_CONSTELLATION": {
                 "total": 19,
-                "healthy": 17,
-                "stale": 1,
+                "healthy": 15,
+                "stale": 3,
                 "running": 0,
                 "failing": 0,
                 "ghost": 1
             },
             "P5_SENSORY_SWARM_CORE": {
                 "total": 18,
-                "healthy": 18,
-                "stale": 0,
+                "healthy": 15,
+                "stale": 3,
                 "running": 0,
                 "failing": 0,
                 "ghost": 0
@@ -208,7 +216,7 @@
             "case": "Đói quặng / Delta-CID",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "28 nút có CID hợp lệ (27 nút biến thiên Delta-CID)"
+            "desc": "28 nút có CID hợp lệ (26 nút biến thiên Delta-CID)"
         },
         {
             "id": 5,
@@ -243,7 +251,7 @@
             "case": "Quá nhiệt / Hạn mức API",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Chu kỳ quét 6.3s | Hạn mức API còn 4913"
+            "desc": "Chu kỳ quét 6.2s | Hạn mức API còn 4915"
         },
         {
             "id": 10,
@@ -257,7 +265,7 @@
             "case": "Chỉ thị hết hạn (TTL 6.5h)",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "55/57 nút cron (96%) còn hạn TTL <= 6.5h"
+            "desc": "50/57 nút cron (88%) còn hạn TTL <= 6.5h"
         },
         {
             "id": 12,
@@ -268,7 +276,7 @@
         }
     ],
     "rate_limit": {
-        "remaining": 4913,
+        "remaining": 4915,
         "limit": 5000,
         "source": "github_api"
     }
