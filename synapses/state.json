@@ -1,15 +1,15 @@
 {
-    "generation_epoch": 177,
-    "last_t": 1798670002,
-    "quantum_cid": "bf8a76e4c837966df410cb0b603c8950f31dfc28f82a20abacae14ba8240e3d07c91b4c40239f73ef5b4b636e82faed24775462f502ddc6b7957ebf544557ee3",
-    "health_score": 94.2,
+    "generation_epoch": 178,
+    "last_t": 1798702152,
+    "quantum_cid": "290130049c2aef579a54182485f8d439bd539298aeccd986aa0ed807fe0b0a94b13223eed3de07135df643b0291577bbb215666bf3a85c6fdf9f21095d677447",
+    "health_score": 93.8,
     "high_water_mark": {
         "best_health_score": 100.0,
         "best_ci_healthy_ratio": 100.0,
         "best_total_nodes": 85,
         "best_epoch": 167,
-        "delta_from_peak": -5.8,
-        "trend": "🔴 REGRESSION_ALERT (-5.8%)"
+        "delta_from_peak": -6.2,
+        "trend": "🔴 REGRESSION_ALERT (-6.2%)"
     },
     "history": [
         {
@@ -115,10 +115,18 @@
             "high_water_mark": 100.0,
             "ci_healthy_ratio": 100.0,
             "total_nodes": 85
+        },
+        {
+            "epoch": 178,
+            "timestamp": 1798702152,
+            "health_score": 93.8,
+            "high_water_mark": 100.0,
+            "ci_healthy_ratio": 98.8,
+            "total_nodes": 85
         }
     ],
     "total_nodes": 85,
-    "failing_nodes": 0,
+    "failing_nodes": 1,
     "ghost_nodes": 1,
     "status": "atlas_active"
 }
