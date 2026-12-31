@@ -1,7 +1,7 @@
 {
     "contract": "bodhi.atlas.health.v3.1",
-    "epoch": 179,
-    "timestamp": 1798735763,
+    "epoch": 180,
+    "timestamp": 1798755690,
     "health_score": 94.2,
     "high_water_mark": {
         "best_health_score": 100.0,
@@ -131,44 +131,50 @@
             "high_water_mark": 100.0,
             "ci_healthy_ratio": 100.0,
             "total_nodes": 85
+        },
+        {
+            "epoch": 180,
+            "timestamp": 1798755690,
+            "health_score": 94.2,
+            "high_water_mark": 100.0,
+            "ci_healthy_ratio": 100.0,
+            "total_nodes": 85
         }
     ],
     "summary": {
         "total_nodes": 85,
         "scheduled_nodes": 57,
         "on_demand_nodes": 28,
-        "healthy_nodes": 49,
-        "standby_ready_nodes": 27,
-        "stale_ttl_nodes": 7,
+        "healthy_nodes": 52,
+        "standby_ready_nodes": 28,
+        "stale_ttl_nodes": 3,
         "running_nodes": 1,
         "failing_nodes": [],
         "ghost_nodes": [
             "nexus-lottery"
         ],
-        "lazarus_nodes": [
-            "ecosystem-explorer"
-        ],
+        "lazarus_nodes": [],
         "byzantine_outliers": [
             "nexus-lottery"
         ],
         "synapse_coverage_pct": 86.0,
-        "ttl_fresh_pct": 86.0,
+        "ttl_fresh_pct": 93.0,
         "rule_score": 91.7,
         "ci_healthy_ratio": 100.0,
         "sub_ecosystems": {
             "P1_CONSTITUTION_CONTROL": {
                 "total": 7,
                 "healthy": 6,
-                "stale": 1,
-                "running": 0,
+                "stale": 0,
+                "running": 1,
                 "failing": 0,
                 "ghost": 0
             },
             "P2_SOFTWARE_FACTORY": {
                 "total": 28,
-                "healthy": 27,
+                "healthy": 28,
                 "stale": 0,
-                "running": 1,
+                "running": 0,
                 "failing": 0,
                 "ghost": 0
             },
@@ -182,16 +188,16 @@
             },
             "P4_NEXUS_CONSTELLATION": {
                 "total": 19,
-                "healthy": 16,
-                "stale": 2,
+                "healthy": 18,
+                "stale": 0,
                 "running": 0,
                 "failing": 0,
                 "ghost": 1
             },
             "P5_SENSORY_SWARM_CORE": {
                 "total": 18,
-                "healthy": 14,
-                "stale": 4,
+                "healthy": 15,
+                "stale": 3,
                 "running": 0,
                 "failing": 0,
                 "ghost": 0
@@ -203,7 +209,7 @@
         "open": "🟢 READY (On-Demand)",
         "tag": "🟢 ONLINE",
         "storage": "🟢 READY (On-Demand)",
-        "console": "🟡 RUNNING",
+        "console": "🟢 READY (On-Demand)",
         "nexus-08": "🟢 ONLINE",
         "nexus-14": "🟢 ONLINE",
         "vault": "🟢 ONLINE",
@@ -228,7 +234,7 @@
             "case": "Nút Hồi sinh (Lazarus)",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Đã cấp chứng chỉ hồi sinh cho 1 nút: ecosystem-explorer"
+            "desc": "Sẵn sàng cấp chứng chỉ hồi sinh (0 nút vừa phục hồi)"
         },
         {
             "id": 3,
@@ -242,7 +248,7 @@
             "case": "Đói quặng / Delta-CID",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "28 nút có CID hợp lệ (25 nút biến thiên Delta-CID)"
+            "desc": "28 nút có CID hợp lệ (5 nút biến thiên Delta-CID)"
         },
         {
             "id": 5,
@@ -277,7 +283,7 @@
             "case": "Quá nhiệt / Hạn mức API",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Chu kỳ quét 7.0s | Hạn mức API còn 4914"
+            "desc": "Chu kỳ quét 7.6s | Hạn mức API còn 4913"
         },
         {
             "id": 10,
@@ -291,7 +297,7 @@
             "case": "Chỉ thị hết hạn (TTL 6.5h)",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "49/57 nút cron (86%) còn hạn TTL <= 6.5h"
+            "desc": "53/57 nút cron (93%) còn hạn TTL <= 6.5h"
         },
         {
             "id": 12,
@@ -302,7 +308,7 @@
         }
     ],
     "rate_limit": {
-        "remaining": 4914,
+        "remaining": 4913,
         "limit": 5000,
         "source": "github_api"
     }
