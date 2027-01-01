@@ -1,15 +1,15 @@
 {
     "contract": "bodhi.atlas.health.v3.1",
-    "epoch": 181,
-    "timestamp": 1798789438,
-    "health_score": 94.2,
+    "epoch": 182,
+    "timestamp": 1798822649,
+    "health_score": 100.0,
     "high_water_mark": {
         "best_health_score": 100.0,
         "best_ci_healthy_ratio": 100.0,
         "best_total_nodes": 85,
         "best_epoch": 167,
-        "delta_from_peak": -5.8,
-        "trend": "🔴 REGRESSION_ALERT (-5.8%)"
+        "delta_from_peak": 0.0,
+        "trend": "➡️ AT_PEAK (Giữ vững đỉnh)"
     },
     "history": [
         {
@@ -147,34 +147,40 @@
             "high_water_mark": 100.0,
             "ci_healthy_ratio": 100.0,
             "total_nodes": 85
+        },
+        {
+            "epoch": 182,
+            "timestamp": 1798822649,
+            "health_score": 100.0,
+            "high_water_mark": 100.0,
+            "ci_healthy_ratio": 100.0,
+            "total_nodes": 85
         }
     ],
     "summary": {
         "total_nodes": 85,
         "scheduled_nodes": 57,
         "on_demand_nodes": 28,
-        "healthy_nodes": 54,
+        "healthy_nodes": 49,
         "standby_ready_nodes": 27,
-        "stale_ttl_nodes": 2,
-        "running_nodes": 1,
+        "stale_ttl_nodes": 7,
+        "running_nodes": 2,
         "failing_nodes": [],
-        "ghost_nodes": [
+        "ghost_nodes": [],
+        "lazarus_nodes": [
             "nexus-lottery"
         ],
-        "lazarus_nodes": [],
-        "byzantine_outliers": [
-            "nexus-lottery"
-        ],
+        "byzantine_outliers": [],
         "synapse_coverage_pct": 86.0,
-        "ttl_fresh_pct": 94.7,
-        "rule_score": 91.7,
+        "ttl_fresh_pct": 87.7,
+        "rule_score": 100.0,
         "ci_healthy_ratio": 100.0,
         "sub_ecosystems": {
             "P1_CONSTITUTION_CONTROL": {
                 "total": 7,
-                "healthy": 7,
+                "healthy": 6,
                 "stale": 0,
-                "running": 0,
+                "running": 1,
                 "failing": 0,
                 "ghost": 0
             },
@@ -196,16 +202,16 @@
             },
             "P4_NEXUS_CONSTELLATION": {
                 "total": 19,
-                "healthy": 18,
-                "stale": 0,
+                "healthy": 17,
+                "stale": 2,
                 "running": 0,
                 "failing": 0,
-                "ghost": 1
+                "ghost": 0
             },
             "P5_SENSORY_SWARM_CORE": {
                 "total": 18,
-                "healthy": 16,
-                "stale": 2,
+                "healthy": 13,
+                "stale": 5,
                 "running": 0,
                 "failing": 0,
                 "ghost": 0
@@ -233,16 +239,16 @@
         {
             "id": 1,
             "case": "Nút Ma chập chờn (>72h)",
-            "level": "WARN",
-            "status": "🟡 CẢNH BÁO",
-            "desc": "1/57 nút ngủ đông (>72h): nexus-lottery"
+            "level": "PASS",
+            "status": "🟢 AN TOÀN",
+            "desc": "0/57 nút cron vượt ngưỡng ân hạn 72h"
         },
         {
             "id": 2,
             "case": "Nút Hồi sinh (Lazarus)",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Sẵn sàng cấp chứng chỉ hồi sinh (0 nút vừa phục hồi)"
+            "desc": "Đã cấp chứng chỉ hồi sinh cho 1 nút: nexus-lottery"
         },
         {
             "id": 3,
@@ -261,9 +267,9 @@
         {
             "id": 5,
             "case": "Chân lý đối kháng (MAD/CI)",
-            "level": "WARN",
-            "status": "🟡 CẢNH BÁO",
-            "desc": "1 nút ngoại lai thời gian (MAD > 3σ)"
+            "level": "PASS",
+            "status": "🟢 AN TOÀN",
+            "desc": "0 nút dị biệt Byzantine (MAD <= 3σ, 0 CI fail)"
         },
         {
             "id": 6,
@@ -291,7 +297,7 @@
             "case": "Quá nhiệt / Hạn mức API",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Chu kỳ quét 6.1s | Hạn mức API còn 4914"
+            "desc": "Chu kỳ quét 8.7s | Hạn mức API còn 4913"
         },
         {
             "id": 10,
@@ -305,7 +311,7 @@
             "case": "Chỉ thị hết hạn (TTL 6.5h)",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "54/57 nút cron (95%) còn hạn TTL <= 6.5h"
+            "desc": "50/57 nút cron (88%) còn hạn TTL <= 6.5h"
         },
         {
             "id": 12,
@@ -316,7 +322,7 @@
         }
     ],
     "rate_limit": {
-        "remaining": 4914,
+        "remaining": 4913,
         "limit": 5000,
         "source": "github_api"
     }
