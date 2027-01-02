@@ -1,15 +1,15 @@
 {
     "contract": "bodhi.atlas.health.v3.1",
-    "epoch": 183,
-    "timestamp": 1798854246,
-    "health_score": 100.0,
+    "epoch": 184,
+    "timestamp": 1798890552,
+    "health_score": 96.7,
     "high_water_mark": {
         "best_health_score": 100.0,
         "best_ci_healthy_ratio": 100.0,
         "best_total_nodes": 85,
         "best_epoch": 167,
-        "delta_from_peak": 0.0,
-        "trend": "➡️ AT_PEAK (Giữ vững đỉnh)"
+        "delta_from_peak": -3.3,
+        "trend": "🟡 MINOR_DIP (-3.3%)"
     },
     "history": [
         {
@@ -163,39 +163,49 @@
             "high_water_mark": 100.0,
             "ci_healthy_ratio": 100.0,
             "total_nodes": 85
+        },
+        {
+            "epoch": 184,
+            "timestamp": 1798890552,
+            "health_score": 96.7,
+            "high_water_mark": 100.0,
+            "ci_healthy_ratio": 98.8,
+            "total_nodes": 85
         }
     ],
     "summary": {
         "total_nodes": 85,
         "scheduled_nodes": 57,
         "on_demand_nodes": 28,
-        "healthy_nodes": 56,
-        "standby_ready_nodes": 28,
-        "stale_ttl_nodes": 1,
+        "healthy_nodes": 53,
+        "standby_ready_nodes": 27,
+        "stale_ttl_nodes": 4,
         "running_nodes": 0,
-        "failing_nodes": [],
+        "failing_nodes": [
+            "ecosystem-explorer"
+        ],
         "ghost_nodes": [],
         "lazarus_nodes": [],
         "byzantine_outliers": [],
         "synapse_coverage_pct": 86.0,
-        "ttl_fresh_pct": 98.2,
-        "rule_score": 100.0,
-        "ci_healthy_ratio": 100.0,
+        "ttl_fresh_pct": 93.0,
+        "rule_score": 95.8,
+        "ci_healthy_ratio": 98.8,
         "sub_ecosystems": {
             "P1_CONSTITUTION_CONTROL": {
                 "total": 7,
-                "healthy": 7,
-                "stale": 0,
+                "healthy": 6,
+                "stale": 1,
                 "running": 0,
                 "failing": 0,
                 "ghost": 0
             },
             "P2_SOFTWARE_FACTORY": {
                 "total": 28,
-                "healthy": 28,
+                "healthy": 27,
                 "stale": 0,
                 "running": 0,
-                "failing": 0,
+                "failing": 1,
                 "ghost": 0
             },
             "P3_INDUSTRIAL_PIPELINE": {
@@ -216,8 +226,8 @@
             },
             "P5_SENSORY_SWARM_CORE": {
                 "total": 18,
-                "healthy": 18,
-                "stale": 0,
+                "healthy": 16,
+                "stale": 2,
                 "running": 0,
                 "failing": 0,
                 "ghost": 0
@@ -273,9 +283,9 @@
         {
             "id": 5,
             "case": "Chân lý đối kháng (MAD/CI)",
-            "level": "PASS",
-            "status": "🟢 AN TOÀN",
-            "desc": "0 nút dị biệt Byzantine (MAD <= 3σ, 0 CI fail)"
+            "level": "WARN",
+            "status": "🟡 CẢNH BÁO",
+            "desc": "1 nút lỗi CI (ecosystem-explorer); 0 ngoại lai MAD"
         },
         {
             "id": 6,
@@ -303,7 +313,7 @@
             "case": "Quá nhiệt / Hạn mức API",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "Chu kỳ quét 4.8s | Hạn mức API còn 4913"
+            "desc": "Chu kỳ quét 7.0s | Hạn mức API còn 4913"
         },
         {
             "id": 10,
@@ -317,7 +327,7 @@
             "case": "Chỉ thị hết hạn (TTL 6.5h)",
             "level": "PASS",
             "status": "🟢 AN TOÀN",
-            "desc": "56/57 nút cron (98%) còn hạn TTL <= 6.5h"
+            "desc": "53/57 nút cron (93%) còn hạn TTL <= 6.5h"
         },
         {
             "id": 12,
